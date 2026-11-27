@@ -76,7 +76,7 @@ def grafik_garis(df, tebal=None, tinggi=300):
         warna = alt.Scale(domain=urut, range=(PALET * 3)[:len(urut) - (1 if tebal in df.columns else 0)] + (["#111827"] if tebal in df.columns else []))
         dash = alt.condition(alt.datum.seri == tebal, alt.value([5, 4]), alt.value([1, 0])) if tebal else alt.value([1, 0])
         c = alt.Chart(panjang).mark_line(point=True).encode(
-            x=alt.X(f"{x}:T" if str(df.index.dtype).startswith("datetime") else f"{x}:O", title=None),
+            x=alt.X(f"yearmonth({x}):O", title=None, axis=alt.Axis(format="%b %Y", labelAngle=-45)) if str(df.index.dtype).startswith("datetime") else alt.X(f"{x}:O", title=None),
             y=alt.Y("nilai:Q", title=None, scale=alt.Scale(zero=False)), color=alt.Color("seri:N", scale=warna, title=None),
             strokeDash=dash, tooltip=[x, "seri", alt.Tooltip("nilai:Q", format=".2f")]).properties(height=tinggi)
         st.altair_chart(c, use_container_width=True)
