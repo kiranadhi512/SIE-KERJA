@@ -1,0 +1,7 @@
+model,variabel,koef,se,p,n,provinsi
+FE: TPT ~ PDRB (semua),pdrb_growth_persen,-0.054,0.033,0.112,178,38
+FE: TPT ~ PDRB (tanpa 6 provinsi anomali),pdrb_growth_persen,-0.164,0.077,0.041,151,32
+"Perubahan TPT ~ PDRB, efek tetap tahun (tanpa anomali)",pdrb_growth_persen,-0.071,0.028,0.017,119,32
+FE: TPT ~ kenaikan UMP,ump_yoy_persen,-0.03,0.025,0.241,139,37
+FE: TPT ~ kenaikan UMP (jeda 1 tahun),ump_yoy_l1,0.056,0.036,0.125,102,34
+FE: TPT ~ ln(UMP),lnump,1.233,4.857,0.801,177,38

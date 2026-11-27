@@ -1,0 +1,191 @@
+provinsi,provinsi_baku,tahun,tpt_feb,tpt_agu,tpt_rata2,tpt_agu_minus_feb,pdrb_growth_persen,ump_rp,ump_yoy_persen,outlier_tpt_rata2,outlier_pdrb_growth_persen,outlier_ump_rp,outlier_ump_yoy_persen
+aceh,Aceh,2021,6.3,6.3,6.3,0.0,2.81,3165031.0,,False,False,False,False
+aceh,Aceh,2022,5.97,6.17,6.07,0.20000000000000018,4.21,3166460.0,0.04514963676500727,False,False,False,False
+aceh,Aceh,2023,5.75,6.03,5.890000000000001,0.28000000000000025,4.23,3413666.0,7.807014773595755,False,False,False,False
+aceh,Aceh,2024,5.56,5.75,5.654999999999999,0.1900000000000004,4.66,3460672.0,1.376994703055301,False,False,False,False
+aceh,Aceh,2025,5.5,5.64,5.57,0.13999999999999968,2.97,3685616.0,6.50000924675902,False,False,False,False
+bali,Bali,2021,5.42,5.37,5.395,-0.04999999999999982,-2.46,2494000.0,,False,True,False,False
+bali,Bali,2022,4.84,4.8,4.82,-0.040000000000000036,4.84,2516971.0,0.921050521250999,False,False,False,False
+bali,Bali,2023,3.73,2.69,3.21,-1.04,5.72,2713672.0,7.8149887305018595,False,False,False,False
+bali,Bali,2024,1.87,1.79,1.83,-0.08000000000000007,5.48,2813672.0,3.685043734099036,False,False,False,False
+bali,Bali,2025,1.58,1.49,1.5350000000000001,-0.09000000000000008,5.82,2996561.0,6.500011373038506,False,False,False,False
+banten,Banten,2021,9.01,8.98,8.995000000000001,-0.02999999999999936,4.49,2460997.0,,False,False,False,False
+banten,Banten,2022,8.53,8.09,8.309999999999999,-0.4399999999999995,5.03,2501203.0,1.633728119132205,False,False,False,False
+banten,Banten,2023,7.97,7.52,7.744999999999999,-0.4500000000000002,4.81,2661280.0,6.400000319846089,False,False,False,False
+banten,Banten,2024,7.02,6.68,6.85,-0.33999999999999986,4.79,2727812.0,2.499999999999991,False,False,False,False
+banten,Banten,2025,6.64,6.69,6.665,0.05000000000000071,5.37,2905120.0,6.500008065071938,False,False,False,False
+bengkulu,Bengkulu,2021,3.72,3.65,3.685,-0.07000000000000028,3.27,2215000.0,,False,False,False,False
+bengkulu,Bengkulu,2022,3.39,3.59,3.49,0.19999999999999973,4.31,2238094.0,1.042618510158011,False,False,False,False
+bengkulu,Bengkulu,2023,3.21,3.42,3.315,0.20999999999999996,4.28,2418280.0,8.050868283459046,False,False,False,False
+bengkulu,Bengkulu,2024,3.17,3.11,3.1399999999999997,-0.06000000000000005,4.62,2507079.0,3.6719900094281943,False,False,False,False
+bengkulu,Bengkulu,2025,3.24,3.41,3.325,0.16999999999999993,4.8,2670039.0,6.499994615247462,False,False,False,False
+di yogyakarta,DI Yogyakarta,2021,4.28,4.56,4.42,0.27999999999999936,5.58,1765000.0,,False,False,False,False
+di yogyakarta,DI Yogyakarta,2022,3.73,4.06,3.8949999999999996,0.3299999999999996,5.15,1840916.0,4.301189801699712,False,False,False,False
+di yogyakarta,DI Yogyakarta,2023,3.58,3.69,3.635,0.10999999999999988,5.07,1981782.0,7.651951528478218,False,False,False,False
+di yogyakarta,DI Yogyakarta,2024,3.24,3.48,3.3600000000000003,0.23999999999999977,5.03,2125898.0,7.2720410216663645,False,False,False,False
+di yogyakarta,DI Yogyakarta,2025,3.18,3.46,3.3200000000000003,0.2799999999999998,5.49,2264081.0,6.499982595590192,False,False,False,False
+dki jakarta,DKI Jakarta,2021,8.51,8.5,8.504999999999999,-0.009999999999999787,3.55,4416187.0,,False,False,False,False
+dki jakarta,DKI Jakarta,2022,8.0,7.18,7.59,-0.8200000000000003,5.25,4641854.0,5.1099964743340776,False,False,True,False
+dki jakarta,DKI Jakarta,2023,7.57,6.53,7.050000000000001,-1.04,4.96,4901798.0,5.600003791588448,False,False,True,False
+dki jakarta,DKI Jakarta,2024,6.03,6.21,6.12,0.17999999999999972,4.91,5067381.0,3.378005376802551,False,False,True,False
+dki jakarta,DKI Jakarta,2025,6.18,6.05,6.115,-0.1299999999999999,5.21,5396761.0,6.500004637504064,False,False,True,False
+gorontalo,Gorontalo,2021,3.41,3.01,3.21,-0.40000000000000036,2.4,2788826.0,,False,False,False,False
+gorontalo,Gorontalo,2022,3.25,2.58,2.915,-0.6699999999999999,4.03,2800580.0,0.42146767134270124,False,False,False,False
+gorontalo,Gorontalo,2023,3.07,3.06,3.065,-0.009999999999999787,4.5,2989350.0,6.740389490748355,False,False,False,False
+gorontalo,Gorontalo,2024,3.05,3.13,3.09,0.08000000000000007,4.13,3025100.0,1.19591215481627,False,False,False,False
+gorontalo,Gorontalo,2025,3.12,3.42,3.27,0.2999999999999998,5.71,3221731.0,6.499983471620774,False,False,False,False
+jambi,Jambi,2021,4.76,5.09,4.925,0.33000000000000007,3.7,2630162.0,,False,False,False,False
+jambi,Jambi,2022,4.7,4.59,4.645,-0.11000000000000032,5.12,2698941.0,2.615010025998399,False,False,False,False
+jambi,Jambi,2023,4.5,4.53,4.515000000000001,0.03000000000000025,4.65,2943033.0,9.04399169896637,False,False,False,False
+jambi,Jambi,2024,4.45,4.48,4.465,0.03000000000000025,4.5,3037122.0,3.1970079846199484,False,False,False,False
+jambi,Jambi,2025,4.48,4.26,4.37,-0.22000000000000064,4.93,3234535.0,6.500002304813579,False,False,False,False
+jawa barat,Jawa Barat,2021,8.92,9.82,9.370000000000001,0.9000000000000004,3.74,1810351.0,,True,False,False,False
+jawa barat,Jawa Barat,2022,8.35,8.31,8.33,-0.03999999999999915,5.45,1841487.0,1.7198874693360677,False,False,False,False
+jawa barat,Jawa Barat,2023,7.89,7.44,7.665,-0.4499999999999993,5.0,1986670.0,7.884008955805832,False,False,False,False
+jawa barat,Jawa Barat,2024,6.91,6.75,6.83,-0.16000000000000014,4.95,2057495.0,3.565010796961743,False,False,False,False
+jawa barat,Jawa Barat,2025,6.74,6.77,6.755,0.02999999999999936,5.32,2191232.0,6.499991494511526,False,False,False,False
+jawa tengah,Jawa Tengah,2021,5.96,5.95,5.955,-0.009999999999999787,3.33,1798979.0,,False,False,False,False
+jawa tengah,Jawa Tengah,2022,5.75,5.57,5.66,-0.17999999999999972,5.31,1812935.0,0.7757733692277613,False,False,False,False
+jawa tengah,Jawa Tengah,2023,5.24,5.13,5.1850000000000005,-0.11000000000000032,4.97,1958170.0,8.01104286695331,False,False,False,False
+jawa tengah,Jawa Tengah,2024,4.39,4.78,4.585,0.39000000000000057,4.95,2036947.0,4.022990853705255,False,False,False,False
+jawa tengah,Jawa Tengah,2025,4.33,4.66,4.495,0.33000000000000007,5.37,2169349.0,6.5000218464201565,False,False,False,False
+jawa timur,Jawa Timur,2021,5.17,5.74,5.455,0.5700000000000003,3.56,1868777.0,,False,False,False,False
+jawa timur,Jawa Timur,2022,4.81,5.49,5.15,0.6800000000000006,5.34,1891567.0,1.2195141528389852,False,False,False,False
+jawa timur,Jawa Timur,2023,4.33,4.88,4.605,0.5499999999999998,4.95,2040244.0,7.859991213633988,False,False,False,False
+jawa timur,Jawa Timur,2024,3.74,4.19,3.9650000000000003,0.4500000000000002,4.93,2165244.0,6.126718176845514,False,False,False,False
+jawa timur,Jawa Timur,2025,3.61,3.88,3.745,0.27,5.33,2305985.0,6.500006465783992,False,False,False,False
+kalimantan barat,Kalimantan Barat,2021,5.73,5.82,5.775,0.08999999999999986,4.8,2399699.0,,False,False,False,False
+kalimantan barat,Kalimantan Barat,2022,4.86,5.11,4.985,0.25,5.07,2434328.0,1.4430559832712353,False,False,False,False
+kalimantan barat,Kalimantan Barat,2023,4.52,5.05,4.785,0.5300000000000002,4.46,2608602.0,7.159018833945141,False,False,False,False
+kalimantan barat,Kalimantan Barat,2024,4.2,4.86,4.53,0.6600000000000001,4.9,2702616.0,3.6039993835778716,False,False,False,False
+kalimantan barat,Kalimantan Barat,2025,4.23,4.82,4.525,0.5899999999999999,5.39,2878286.0,6.49999851995251,False,False,False,False
+kalimantan selatan,Kalimantan Selatan,2021,4.33,4.95,4.640000000000001,0.6200000000000001,3.48,2877449.0,,False,False,False,False
+kalimantan selatan,Kalimantan Selatan,2022,4.2,4.74,4.470000000000001,0.54,5.11,2906473.0,1.008671222322266,False,False,False,False
+kalimantan selatan,Kalimantan Selatan,2023,3.95,4.31,4.13,0.35999999999999943,4.84,3149978.0,8.378023810990154,False,False,False,False
+kalimantan selatan,Kalimantan Selatan,2024,3.89,4.2,4.045,0.31000000000000005,5.06,3282812.0,4.2169818328889885,False,False,False,False
+kalimantan selatan,Kalimantan Selatan,2025,3.94,4.16,4.05,0.2200000000000002,5.22,3496195.0,6.500006701571692,False,False,False,False
+kalimantan tengah,Kalimantan Tengah,2021,4.25,4.53,4.390000000000001,0.28000000000000025,3.59,2903145.0,,False,False,False,False
+kalimantan tengah,Kalimantan Tengah,2022,4.2,4.26,4.23,0.05999999999999961,6.45,2922516.0,0.6672419048996847,False,False,False,False
+kalimantan tengah,Kalimantan Tengah,2023,3.84,4.1,3.9699999999999998,0.2599999999999998,4.14,3181013.0,8.845015733019078,False,False,False,False
+kalimantan tengah,Kalimantan Tengah,2024,3.67,4.01,3.84,0.33999999999999986,4.46,3261616.0,2.533878358874997,False,False,False,False
+kalimantan tengah,Kalimantan Tengah,2025,3.47,3.97,3.72,0.5,4.8,3473621.0,6.4999987736140685,False,False,False,False
+kalimantan timur,Kalimantan Timur,2021,6.81,6.83,6.82,0.020000000000000462,2.55,2981379.0,,False,False,False,False
+kalimantan timur,Kalimantan Timur,2022,6.77,5.71,6.24,-1.0599999999999996,4.48,3014497.0,1.1108282442453543,False,False,False,False
+kalimantan timur,Kalimantan Timur,2023,6.37,5.31,5.84,-1.0600000000000005,6.22,3201396.0,6.200006170183614,False,False,False,False
+kalimantan timur,Kalimantan Timur,2024,5.75,5.14,5.445,-0.6100000000000003,6.17,3360858.0,4.981014532410244,False,False,False,False
+kalimantan timur,Kalimantan Timur,2025,5.33,5.18,5.255,-0.15000000000000036,4.53,3579314.0,6.500006843490569,False,False,False,False
+kalimantan utara,Kalimantan Utara,2021,4.67,4.58,4.625,-0.08999999999999986,3.99,3000804.0,,False,False,False,False
+kalimantan utara,Kalimantan Utara,2022,4.62,4.33,4.475,-0.29000000000000004,5.32,3016738.0,0.5309910277379037,False,False,False,False
+kalimantan utara,Kalimantan Utara,2023,4.1,4.01,4.055,-0.08999999999999986,4.96,3251703.0,7.788710852583147,False,False,False,False
+kalimantan utara,Kalimantan Utara,2024,4.01,3.9,3.955,-0.10999999999999988,4.73,3361653.0,3.3813051191944554,False,False,False,False
+kalimantan utara,Kalimantan Utara,2025,3.9,3.85,3.875,-0.04999999999999982,4.56,3580160.0,6.499986762464771,False,False,False,False
+kepulauan bangka belitung,Kepulauan Bangka Belitung,2021,5.04,5.03,5.035,-0.009999999999999787,5.05,3230024.0,,False,False,False,False
+kepulauan bangka belitung,Kepulauan Bangka Belitung,2022,4.18,4.77,4.475,0.5899999999999999,4.4,3264884.0,1.079248946757061,False,False,False,False
+kepulauan bangka belitung,Kepulauan Bangka Belitung,2023,3.89,4.56,4.225,0.6699999999999995,4.38,3498479.0,7.154771808125493,False,False,False,False
+kepulauan bangka belitung,Kepulauan Bangka Belitung,2024,3.85,4.63,4.24,0.7799999999999998,0.77,3640000.0,4.045215077752351,False,True,False,False
+kepulauan bangka belitung,Kepulauan Bangka Belitung,2025,4.17,4.45,4.3100000000000005,0.28000000000000025,4.09,3876600.0,6.499999999999995,False,False,False,False
+kepulauan riau,Kepulauan Riau,2021,10.12,9.91,10.015,-0.20999999999999908,3.43,3005460.0,,True,False,False,False
+kepulauan riau,Kepulauan Riau,2022,8.02,8.23,8.125,0.21000000000000085,5.06,3050172.0,1.4876923998323077,False,False,False,False
+kepulauan riau,Kepulauan Riau,2023,7.61,6.8,7.205,-0.8100000000000005,5.16,3279194.0,7.508494602927307,False,False,False,False
+kepulauan riau,Kepulauan Riau,2024,6.94,6.39,6.665,-0.5500000000000007,5.02,3402492.0,3.7600093193632445,False,False,False,False
+kepulauan riau,Kepulauan Riau,2025,6.89,6.45,6.67,-0.4399999999999995,6.94,3623654.0,6.500000587804466,False,False,False,False
+lampung,Lampung,2021,4.54,4.69,4.615,0.15000000000000036,2.77,2432002.0,,False,False,False,False
+lampung,Lampung,2022,4.31,4.52,4.414999999999999,0.20999999999999996,4.28,2440486.0,0.34884839732862716,False,False,False,False
+lampung,Lampung,2023,4.18,4.23,4.205,0.05000000000000071,4.55,2633285.0,7.900024831119712,False,False,False,False
+lampung,Lampung,2024,4.12,4.19,4.155,0.07000000000000028,4.57,2716497.0,3.1600073672238382,False,False,False,False
+lampung,Lampung,2025,4.07,4.21,4.140000000000001,0.13999999999999968,5.28,2893070.0,6.500025584419933,False,False,False,False
+maluku,Maluku,2021,6.73,6.93,6.83,0.1999999999999993,3.63,2604961.0,,False,False,False,False
+maluku,Maluku,2022,6.44,6.88,6.66,0.4399999999999995,5.31,2619313.0,0.5509487474092634,False,False,False,False
+maluku,Maluku,2023,6.08,6.31,6.195,0.22999999999999954,5.21,2812828.0,7.38800593896185,False,False,False,False
+maluku,Maluku,2024,5.96,6.11,6.035,0.15000000000000036,5.34,2949953.0,4.874987023735544,False,False,False,False
+maluku,Maluku,2025,5.95,6.27,6.109999999999999,0.3199999999999994,4.56,3141700.0,6.500001864436489,False,False,False,False
+maluku utara,Maluku Utara,2021,5.06,4.71,4.885,-0.34999999999999964,16.79,2721530.0,,False,True,False,False
+maluku utara,Maluku Utara,2022,4.98,3.98,4.48,-1.0000000000000004,22.94,2862231.0,5.169922800777504,False,True,False,False
+maluku utara,Maluku Utara,2023,4.6,4.31,4.455,-0.29000000000000004,21.57,2976720.0,3.999991614932541,False,True,False,False
+maluku utara,Maluku Utara,2024,4.16,4.03,4.095000000000001,-0.1299999999999999,13.92,3200000.0,7.500873444596734,False,True,False,False
+maluku utara,Maluku Utara,2025,4.26,4.55,4.404999999999999,0.29000000000000004,34.17,3408000.0,6.499999999999995,False,True,False,False
+nusa tenggara barat,Nusa Tenggara Barat,2021,3.97,3.01,3.49,-0.9600000000000004,2.3,2183883.0,,False,True,False,False
+nusa tenggara barat,Nusa Tenggara Barat,2022,3.92,2.89,3.4050000000000002,-1.0299999999999998,6.95,2207212.0,1.0682348825463706,False,False,False,False
+nusa tenggara barat,Nusa Tenggara Barat,2023,3.73,2.8,3.2649999999999997,-0.9300000000000002,1.8,2371407.0,7.439022622203928,False,True,False,False
+nusa tenggara barat,Nusa Tenggara Barat,2024,3.3,2.73,3.0149999999999997,-0.5699999999999998,5.3,2444067.0,3.064003774974089,False,False,False,False
+nusa tenggara barat,Nusa Tenggara Barat,2025,3.22,3.06,3.14,-0.16000000000000014,3.22,2602931.0,6.499985475029946,False,False,False,False
+nusa tenggara timur,Nusa Tenggara Timur,2021,3.38,3.77,3.575,0.3900000000000001,2.52,1950000.0,,False,False,False,False
+nusa tenggara timur,Nusa Tenggara Timur,2022,3.3,3.54,3.42,0.2400000000000002,3.08,1975000.0,1.2820512820512775,False,False,False,False
+nusa tenggara timur,Nusa Tenggara Timur,2023,3.1,3.14,3.12,0.040000000000000036,3.49,2123994.0,7.543999999999995,False,False,False,False
+nusa tenggara timur,Nusa Tenggara Timur,2024,3.17,3.02,3.0949999999999998,-0.1499999999999999,3.87,2186826.0,2.9582004468939216,False,False,False,False
+nusa tenggara timur,Nusa Tenggara Timur,2025,3.23,3.31,3.27,0.08000000000000007,5.14,2328970.0,6.5000141757963315,False,False,False,False
+papua,Papua,2021,3.77,3.33,3.55,-0.43999999999999995,15.16,3516700.0,,False,True,False,False
+papua,Papua,2022,3.6,2.83,3.215,-0.77,8.97,3561932.0,1.2862058179543334,False,True,False,False
+papua,Papua,2023,3.49,2.67,3.08,-0.8200000000000003,4.22,3864696.0,8.499993823576645,False,False,False,False
+papua,Papua,2024,5.81,6.48,6.145,0.6700000000000008,4.11,4024270.0,4.129018168570053,False,False,False,False
+papua,Papua,2025,6.92,6.96,6.9399999999999995,0.040000000000000036,3.97,4285850.0,6.500060880606928,False,False,False,False
+papua barat,Papua Barat,2021,6.18,5.84,6.01,-0.33999999999999986,-0.51,3134600.0,,False,True,False,False
+papua barat,Papua Barat,2022,5.78,5.37,5.575,-0.41000000000000014,2.03,3200000.0,2.086390608052069,False,True,False,False
+papua barat,Papua Barat,2023,5.53,5.38,5.455,-0.15000000000000036,5.18,3282000.0,2.562500000000001,False,False,False,False
+papua barat,Papua Barat,2024,4.31,4.13,4.22,-0.17999999999999972,20.8,3393500.0,3.397318708104824,False,True,False,False
+papua barat,Papua Barat,2025,4.21,4.55,4.38,0.33999999999999986,6.46,3615000.0,6.527184322970392,False,False,False,False
+papua barat daya,Papua Barat Daya,2021,,,,,,,,False,False,False,False
+papua barat daya,Papua Barat Daya,2022,,,,,,,,False,False,False,False
+papua barat daya,Papua Barat Daya,2023,,,,,1.82,,,False,True,False,False
+papua barat daya,Papua Barat Daya,2024,6.02,6.48,6.25,0.46000000000000085,3.6,3393500.0,,False,False,False,False
+papua barat daya,Papua Barat Daya,2025,6.61,6.85,6.73,0.23999999999999932,4.03,3614000.0,6.497716222189487,False,False,False,False
+papua pegunungan,Papua Pegunungan,2021,,,,,,,,False,False,False,False
+papua pegunungan,Papua Pegunungan,2022,,,,,,,,False,False,False,False
+papua pegunungan,Papua Pegunungan,2023,,,,,4.78,,,False,False,False,False
+papua pegunungan,Papua Pegunungan,2024,1.18,1.32,1.25,0.14000000000000012,4.75,4024270.0,,False,False,False,False
+papua pegunungan,Papua Pegunungan,2025,1.68,1.68,1.68,0.0,3.75,,0.0,False,False,False,False
+papua selatan,Papua Selatan,2021,,,,,,,,False,False,False,False
+papua selatan,Papua Selatan,2022,,,,,,,,False,False,False,False
+papua selatan,Papua Selatan,2023,,,,,4.23,,,False,False,False,False
+papua selatan,Papua Selatan,2024,4.75,4.05,4.4,-0.7000000000000002,5.09,4024270.0,,False,False,False,False
+papua selatan,Papua Selatan,2025,4.9,4.04,4.470000000000001,-0.8600000000000003,3.39,4285850.0,6.500060880606928,False,False,False,False
+papua tengah,Papua Tengah,2021,,,,,,,,False,False,False,False
+papua tengah,Papua Tengah,2022,,,,,,,,False,False,False,False
+papua tengah,Papua Tengah,2023,,,,,5.95,,,False,False,False,False
+papua tengah,Papua Tengah,2024,2.49,2.75,2.62,0.2599999999999998,4.36,4024270.0,,False,False,False,False
+papua tengah,Papua Tengah,2025,3.55,3.62,3.585,0.07000000000000028,-21.8,4285848.0,6.500011182152288,False,True,False,False
+riau,Riau,2021,4.96,4.42,4.6899999999999995,-0.54,3.36,2888564.0,,False,False,False,False
+riau,Riau,2022,4.4,4.37,4.385,-0.03000000000000025,4.55,2938564.0,1.7309638976321873,False,False,False,False
+riau,Riau,2023,4.25,4.23,4.24,-0.019999999999999574,4.21,3191663.0,8.613016425709974,False,False,False,False
+riau,Riau,2024,3.85,3.7,3.7750000000000004,-0.1499999999999999,3.52,3294626.0,3.225998484175796,False,False,False,False
+riau,Riau,2025,4.12,4.16,4.140000000000001,0.040000000000000036,4.79,3508776.0,6.499979056803418,False,False,False,False
+sulawesi barat,Sulawesi Barat,2021,3.28,3.13,3.205,-0.1499999999999999,2.57,2678863.0,,False,False,False,False
+sulawesi barat,Sulawesi Barat,2022,3.11,2.34,2.7249999999999996,-0.77,2.26,2678863.0,0.0,False,True,False,False
+sulawesi barat,Sulawesi Barat,2023,3.04,2.27,2.6550000000000002,-0.77,5.23,2871795.0,7.202010703794848,False,False,False,False
+sulawesi barat,Sulawesi Barat,2024,3.02,2.68,2.85,-0.33999999999999986,4.76,2914958.0,1.5029972543304737,False,False,False,False
+sulawesi barat,Sulawesi Barat,2025,3.17,2.86,3.0149999999999997,-0.31000000000000005,5.36,3104430.0,6.499990737430861,False,False,False,False
+sulawesi selatan,Sulawesi Selatan,2021,5.79,5.72,5.755,-0.07000000000000028,4.64,3165876.0,,False,False,False,False
+sulawesi selatan,Sulawesi Selatan,2022,5.75,4.51,5.13,-1.2400000000000002,5.1,3165876.0,0.0,False,False,False,False
+sulawesi selatan,Sulawesi Selatan,2023,5.26,4.33,4.795,-0.9299999999999997,4.51,3385145.0,6.9260135267458445,False,False,False,False
+sulawesi selatan,Sulawesi Selatan,2024,4.9,4.19,4.545,-0.71,5.02,3434298.0,1.4520205190619695,False,False,False,False
+sulawesi selatan,Sulawesi Selatan,2025,4.96,4.21,4.585,-0.75,5.43,3657527.0,6.499989226328062,False,False,False,False
+sulawesi tengah,Sulawesi Tengah,2021,3.73,3.75,3.74,0.020000000000000018,11.68,2303711.0,,False,True,False,False
+sulawesi tengah,Sulawesi Tengah,2022,3.67,3.0,3.335,-0.6699999999999999,15.22,2390739.0,3.7777308004345977,False,True,False,False
+sulawesi tengah,Sulawesi Tengah,2023,3.49,2.95,3.22,-0.54,11.91,2599546.0,8.733993965882526,False,True,False,False
+sulawesi tengah,Sulawesi Tengah,2024,3.15,2.94,3.045,-0.20999999999999996,9.89,2736698.0,5.2759981935307065,False,True,False,False
+sulawesi tengah,Sulawesi Tengah,2025,3.02,2.92,2.9699999999999998,-0.10000000000000009,8.47,2915000.0,6.515223820823479,False,True,False,False
+sulawesi tenggara,Sulawesi Tenggara,2021,4.22,3.92,4.07,-0.2999999999999998,4.1,2552015.0,,False,False,False,False
+sulawesi tenggara,Sulawesi Tenggara,2022,3.86,3.36,3.61,-0.5,5.53,2576017.0,0.9405117132932128,False,False,False,False
+sulawesi tenggara,Sulawesi Tenggara,2023,3.66,3.15,3.4050000000000002,-0.5100000000000002,5.35,2758985.0,7.102748157329697,False,False,False,False
+sulawesi tenggara,Sulawesi Tenggara,2024,3.22,3.09,3.1550000000000002,-0.13000000000000034,5.4,2885964.0,4.602380948066043,False,False,False,False
+sulawesi tenggara,Sulawesi Tenggara,2025,3.27,3.31,3.29,0.040000000000000036,5.79,3073552.0,6.500011781158732,False,False,False,False
+sulawesi utara,Sulawesi Utara,2021,7.28,7.06,7.17,-0.22000000000000064,4.16,3310723.0,,False,False,False,False
+sulawesi utara,Sulawesi Utara,2022,6.51,6.61,6.5600000000000005,0.10000000000000053,5.42,3310723.0,0.0,False,False,False,False
+sulawesi utara,Sulawesi Utara,2023,6.19,6.1,6.145,-0.09000000000000075,5.48,3485000.0,5.264016349298939,False,False,False,False
+sulawesi utara,Sulawesi Utara,2024,5.98,5.85,5.915,-0.13000000000000078,5.39,3545000.0,1.7216642754662947,False,False,False,False
+sulawesi utara,Sulawesi Utara,2025,6.03,5.99,6.01,-0.040000000000000036,5.66,3775425.0,6.499999999999995,False,False,False,False
+sumatera barat,Sumatera Barat,2021,6.67,6.52,6.595,-0.15000000000000036,3.29,2484041.0,,False,False,False,False
+sumatera barat,Sumatera Barat,2022,6.17,6.28,6.225,0.11000000000000032,4.36,2512539.0,1.1472435438867556,False,False,False,False
+sumatera barat,Sumatera Barat,2023,5.9,5.94,5.92,0.040000000000000036,4.62,2742476.0,9.15157933866897,False,False,False,False
+sumatera barat,Sumatera Barat,2024,5.79,5.75,5.77,-0.040000000000000036,4.37,2811449.0,2.5149901038331812,False,False,False,False
+sumatera barat,Sumatera Barat,2025,5.69,5.62,5.655,-0.07000000000000028,3.37,2994193.0,6.499993419763261,False,False,False,False
+sumatera selatan,Sumatera Selatan,2021,5.17,4.98,5.075,-0.1899999999999995,3.58,3144446.0,,False,False,False,False
+sumatera selatan,Sumatera Selatan,2022,4.74,4.63,4.6850000000000005,-0.11000000000000032,5.24,3144446.0,0.0,False,False,False,False
+sumatera selatan,Sumatera Selatan,2023,4.53,4.11,4.32,-0.41999999999999993,5.08,3404177.0,8.259992380215774,False,False,False,False
+sumatera selatan,Sumatera Selatan,2024,3.97,3.86,3.915,-0.11000000000000032,5.03,3456874.0,1.5480099889048082,False,False,False,False
+sumatera selatan,Sumatera Selatan,2025,3.89,3.69,3.79,-0.20000000000000018,5.35,3681571.0,6.500005496295214,False,False,False,False
+sumatera utara,Sumatera Utara,2021,6.01,6.33,6.17,0.3200000000000003,2.61,2499423.0,,False,False,False,False
+sumatera utara,Sumatera Utara,2022,5.47,6.16,5.8149999999999995,0.6900000000000004,4.73,2522610.0,0.9276941118010029,False,False,False,False
+sumatera utara,Sumatera Utara,2023,5.24,5.89,5.5649999999999995,0.6499999999999995,5.01,2710494.0,7.448000285418677,False,False,False,False
+sumatera utara,Sumatera Utara,2024,5.1,5.6,5.35,0.5,5.03,2809915.0,3.6680029544429837,False,False,False,False
+sumatera utara,Sumatera Utara,2025,5.05,5.32,5.1850000000000005,0.27000000000000046,4.53,2992559.0,6.499983095574069,False,False,False,False

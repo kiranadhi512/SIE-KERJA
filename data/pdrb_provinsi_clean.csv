@@ -1,0 +1,191 @@
+provinsi,pdrb_growth_persen,tahun
+aceh,2.81,2021
+aceh,4.21,2022
+aceh,4.23,2023
+aceh,4.66,2024
+aceh,2.97,2025
+bali,-2.46,2021
+bali,4.84,2022
+bali,5.72,2023
+bali,5.48,2024
+bali,5.82,2025
+banten,4.49,2021
+banten,5.03,2022
+banten,4.81,2023
+banten,4.79,2024
+banten,5.37,2025
+bengkulu,3.27,2021
+bengkulu,4.31,2022
+bengkulu,4.28,2023
+bengkulu,4.62,2024
+bengkulu,4.8,2025
+di yogyakarta,5.58,2021
+di yogyakarta,5.15,2022
+di yogyakarta,5.07,2023
+di yogyakarta,5.03,2024
+di yogyakarta,5.49,2025
+dki jakarta,3.55,2021
+dki jakarta,5.25,2022
+dki jakarta,4.96,2023
+dki jakarta,4.91,2024
+dki jakarta,5.21,2025
+gorontalo,2.4,2021
+gorontalo,4.03,2022
+gorontalo,4.5,2023
+gorontalo,4.13,2024
+gorontalo,5.71,2025
+jambi,3.7,2021
+jambi,5.12,2022
+jambi,4.65,2023
+jambi,4.5,2024
+jambi,4.93,2025
+jawa barat,3.74,2021
+jawa barat,5.45,2022
+jawa barat,5.0,2023
+jawa barat,4.95,2024
+jawa barat,5.32,2025
+jawa tengah,3.33,2021
+jawa tengah,5.31,2022
+jawa tengah,4.97,2023
+jawa tengah,4.95,2024
+jawa tengah,5.37,2025
+jawa timur,3.56,2021
+jawa timur,5.34,2022
+jawa timur,4.95,2023
+jawa timur,4.93,2024
+jawa timur,5.33,2025
+kalimantan barat,4.8,2021
+kalimantan barat,5.07,2022
+kalimantan barat,4.46,2023
+kalimantan barat,4.9,2024
+kalimantan barat,5.39,2025
+kalimantan selatan,3.48,2021
+kalimantan selatan,5.11,2022
+kalimantan selatan,4.84,2023
+kalimantan selatan,5.06,2024
+kalimantan selatan,5.22,2025
+kalimantan tengah,3.59,2021
+kalimantan tengah,6.45,2022
+kalimantan tengah,4.14,2023
+kalimantan tengah,4.46,2024
+kalimantan tengah,4.8,2025
+kalimantan timur,2.55,2021
+kalimantan timur,4.48,2022
+kalimantan timur,6.22,2023
+kalimantan timur,6.17,2024
+kalimantan timur,4.53,2025
+kalimantan utara,3.99,2021
+kalimantan utara,5.32,2022
+kalimantan utara,4.96,2023
+kalimantan utara,4.73,2024
+kalimantan utara,4.56,2025
+kepulauan bangka belitung,5.05,2021
+kepulauan bangka belitung,4.4,2022
+kepulauan bangka belitung,4.38,2023
+kepulauan bangka belitung,0.77,2024
+kepulauan bangka belitung,4.09,2025
+kepulauan riau,3.43,2021
+kepulauan riau,5.06,2022
+kepulauan riau,5.16,2023
+kepulauan riau,5.02,2024
+kepulauan riau,6.94,2025
+lampung,2.77,2021
+lampung,4.28,2022
+lampung,4.55,2023
+lampung,4.57,2024
+lampung,5.28,2025
+maluku,3.63,2021
+maluku,5.31,2022
+maluku,5.21,2023
+maluku,5.34,2024
+maluku,4.56,2025
+maluku utara,16.79,2021
+maluku utara,22.94,2022
+maluku utara,21.57,2023
+maluku utara,13.92,2024
+maluku utara,34.17,2025
+nusa tenggara barat,2.3,2021
+nusa tenggara barat,6.95,2022
+nusa tenggara barat,1.8,2023
+nusa tenggara barat,5.3,2024
+nusa tenggara barat,3.22,2025
+nusa tenggara timur,2.52,2021
+nusa tenggara timur,3.08,2022
+nusa tenggara timur,3.49,2023
+nusa tenggara timur,3.87,2024
+nusa tenggara timur,5.14,2025
+papua,15.16,2021
+papua,8.97,2022
+papua,4.22,2023
+papua,4.11,2024
+papua,3.97,2025
+papua barat,-0.51,2021
+papua barat,2.03,2022
+papua barat,5.18,2023
+papua barat,20.8,2024
+papua barat,6.46,2025
+papua barat daya,,2021
+papua barat daya,,2022
+papua barat daya,1.82,2023
+papua barat daya,3.6,2024
+papua barat daya,4.03,2025
+papua pegunungan,,2021
+papua pegunungan,,2022
+papua pegunungan,4.78,2023
+papua pegunungan,4.75,2024
+papua pegunungan,3.75,2025
+papua selatan,,2021
+papua selatan,,2022
+papua selatan,4.23,2023
+papua selatan,5.09,2024
+papua selatan,3.39,2025
+papua tengah,,2021
+papua tengah,,2022
+papua tengah,5.95,2023
+papua tengah,4.36,2024
+papua tengah,-21.8,2025
+riau,3.36,2021
+riau,4.55,2022
+riau,4.21,2023
+riau,3.52,2024
+riau,4.79,2025
+sulawesi barat,2.57,2021
+sulawesi barat,2.26,2022
+sulawesi barat,5.23,2023
+sulawesi barat,4.76,2024
+sulawesi barat,5.36,2025
+sulawesi selatan,4.64,2021
+sulawesi selatan,5.1,2022
+sulawesi selatan,4.51,2023
+sulawesi selatan,5.02,2024
+sulawesi selatan,5.43,2025
+sulawesi tengah,11.68,2021
+sulawesi tengah,15.22,2022
+sulawesi tengah,11.91,2023
+sulawesi tengah,9.89,2024
+sulawesi tengah,8.47,2025
+sulawesi tenggara,4.1,2021
+sulawesi tenggara,5.53,2022
+sulawesi tenggara,5.35,2023
+sulawesi tenggara,5.4,2024
+sulawesi tenggara,5.79,2025
+sulawesi utara,4.16,2021
+sulawesi utara,5.42,2022
+sulawesi utara,5.48,2023
+sulawesi utara,5.39,2024
+sulawesi utara,5.66,2025
+sumatera barat,3.29,2021
+sumatera barat,4.36,2022
+sumatera barat,4.62,2023
+sumatera barat,4.37,2024
+sumatera barat,3.37,2025
+sumatera selatan,3.58,2021
+sumatera selatan,5.24,2022
+sumatera selatan,5.08,2023
+sumatera selatan,5.03,2024
+sumatera selatan,5.35,2025
+sumatera utara,2.61,2021
+sumatera utara,4.73,2022
+sumatera utara,5.01,2023
+sumatera utara,5.03,2024
+sumatera utara,4.53,2025

@@ -1,0 +1,229 @@
+provinsi,tahun,ump_rp
+aceh,2021,3165031.0
+aceh,2022,3166460.0
+aceh,2023,3413666.0
+aceh,2024,3460672.0
+aceh,2025,3685616.0
+aceh,2026,3932552.0
+bali,2021,2494000.0
+bali,2022,2516971.0
+bali,2023,2713672.0
+bali,2024,2813672.0
+bali,2025,2996561.0
+bali,2026,3207459.0
+banten,2021,2460997.0
+banten,2022,2501203.0
+banten,2023,2661280.0
+banten,2024,2727812.0
+banten,2025,2905120.0
+banten,2026,31008814.0
+bengkulu,2021,2215000.0
+bengkulu,2022,2238094.0
+bengkulu,2023,2418280.0
+bengkulu,2024,2507079.0
+bengkulu,2025,2670039.0
+bengkulu,2026,2827250.0
+di yogyakarta,2021,1765000.0
+di yogyakarta,2022,1840916.0
+di yogyakarta,2023,1981782.0
+di yogyakarta,2024,2125898.0
+di yogyakarta,2025,2264081.0
+di yogyakarta,2026,2417495.0
+dki jakarta,2021,4416187.0
+dki jakarta,2022,4641854.0
+dki jakarta,2023,4901798.0
+dki jakarta,2024,5067381.0
+dki jakarta,2025,5396761.0
+dki jakarta,2026,5729876.0
+gorontalo,2021,2788826.0
+gorontalo,2022,2800580.0
+gorontalo,2023,2989350.0
+gorontalo,2024,3025100.0
+gorontalo,2025,3221731.0
+gorontalo,2026,3405144.0
+jambi,2021,2630162.0
+jambi,2022,2698941.0
+jambi,2023,2943033.0
+jambi,2024,3037122.0
+jambi,2025,3234535.0
+jambi,2026,3471497.0
+jawa barat,2021,1810351.0
+jawa barat,2022,1841487.0
+jawa barat,2023,1986670.0
+jawa barat,2024,2057495.0
+jawa barat,2025,2191232.0
+jawa barat,2026,2317601.0
+jawa tengah,2021,1798979.0
+jawa tengah,2022,1812935.0
+jawa tengah,2023,1958170.0
+jawa tengah,2024,2036947.0
+jawa tengah,2025,2169349.0
+jawa tengah,2026,232738607.0
+jawa timur,2021,1868777.0
+jawa timur,2022,1891567.0
+jawa timur,2023,2040244.0
+jawa timur,2024,2165244.0
+jawa timur,2025,2305985.0
+jawa timur,2026,2446880.0
+kalimantan barat,2021,2399699.0
+kalimantan barat,2022,2434328.0
+kalimantan barat,2023,2608602.0
+kalimantan barat,2024,2702616.0
+kalimantan barat,2025,2878286.0
+kalimantan barat,2026,3054552.0
+kalimantan selatan,2021,2877449.0
+kalimantan selatan,2022,2906473.0
+kalimantan selatan,2023,3149978.0
+kalimantan selatan,2024,3282812.0
+kalimantan selatan,2025,3496195.0
+kalimantan selatan,2026,3725000.0
+kalimantan tengah,2021,2903145.0
+kalimantan tengah,2022,2922516.0
+kalimantan tengah,2023,3181013.0
+kalimantan tengah,2024,3261616.0
+kalimantan tengah,2025,3473621.0
+kalimantan tengah,2026,3686138.0
+kalimantan timur,2021,2981379.0
+kalimantan timur,2022,3014497.0
+kalimantan timur,2023,3201396.0
+kalimantan timur,2024,3360858.0
+kalimantan timur,2025,3579314.0
+kalimantan timur,2026,3762431.0
+kalimantan utara,2021,3000804.0
+kalimantan utara,2022,3016738.0
+kalimantan utara,2023,3251703.0
+kalimantan utara,2024,3361653.0
+kalimantan utara,2025,3580160.0
+kalimantan utara,2026,3775243.0
+kepulauan bangka belitung,2021,3230024.0
+kepulauan bangka belitung,2022,3264884.0
+kepulauan bangka belitung,2023,3498479.0
+kepulauan bangka belitung,2024,3640000.0
+kepulauan bangka belitung,2025,3876600.0
+kepulauan bangka belitung,2026,4035000.0
+kepulauan riau,2021,3005460.0
+kepulauan riau,2022,3050172.0
+kepulauan riau,2023,3279194.0
+kepulauan riau,2024,3402492.0
+kepulauan riau,2025,3623654.0
+kepulauan riau,2026,3879520.0
+lampung,2021,2432002.0
+lampung,2022,2440486.0
+lampung,2023,2633285.0
+lampung,2024,2716497.0
+lampung,2025,2893070.0
+lampung,2026,3047734.0
+maluku,2021,2604961.0
+maluku,2022,2619313.0
+maluku,2023,2812828.0
+maluku,2024,2949953.0
+maluku,2025,3141700.0
+maluku,2026,3334490.0
+maluku utara,2021,2721530.0
+maluku utara,2022,2862231.0
+maluku utara,2023,2976720.0
+maluku utara,2024,3200000.0
+maluku utara,2025,3408000.0
+maluku utara,2026,3510240.0
+nusa tenggara barat,2021,2183883.0
+nusa tenggara barat,2022,2207212.0
+nusa tenggara barat,2023,2371407.0
+nusa tenggara barat,2024,2444067.0
+nusa tenggara barat,2025,2602931.0
+nusa tenggara barat,2026,2673861.0
+nusa tenggara timur,2021,1950000.0
+nusa tenggara timur,2022,1975000.0
+nusa tenggara timur,2023,2123994.0
+nusa tenggara timur,2024,2186826.0
+nusa tenggara timur,2025,2328970.0
+nusa tenggara timur,2026,2455898.0
+papua,2021,3516700.0
+papua,2022,3561932.0
+papua,2023,3864696.0
+papua,2024,4024270.0
+papua,2025,4285850.0
+papua,2026,4436283.0
+papua barat,2021,3134600.0
+papua barat,2022,3200000.0
+papua barat,2023,3282000.0
+papua barat,2024,3393500.0
+papua barat,2025,3615000.0
+papua barat,2026,3841000.0
+papua barat daya,2021,
+papua barat daya,2022,
+papua barat daya,2023,
+papua barat daya,2024,3393500.0
+papua barat daya,2025,3614000.0
+papua barat daya,2026,3766000.0
+papua pegunungan,2021,
+papua pegunungan,2022,
+papua pegunungan,2023,
+papua pegunungan,2024,4024270.0
+papua pegunungan,2025,
+papua pegunungan,2026,4508714.0
+papua selatan,2021,
+papua selatan,2022,
+papua selatan,2023,
+papua selatan,2024,4024270.0
+papua selatan,2025,4285850.0
+papua selatan,2026,4508100.0
+papua tengah,2021,
+papua tengah,2022,
+papua tengah,2023,
+papua tengah,2024,4024270.0
+papua tengah,2025,4285848.0
+papua tengah,2026,4285848.0
+riau,2021,2888564.0
+riau,2022,2938564.0
+riau,2023,3191663.0
+riau,2024,3294626.0
+riau,2025,3508776.0
+riau,2026,3780495.0
+sulawesi barat,2021,2678863.0
+sulawesi barat,2022,2678863.0
+sulawesi barat,2023,2871795.0
+sulawesi barat,2024,2914958.0
+sulawesi barat,2025,3104430.0
+sulawesi barat,2026,3315934.0
+sulawesi selatan,2021,3165876.0
+sulawesi selatan,2022,3165876.0
+sulawesi selatan,2023,3385145.0
+sulawesi selatan,2024,3434298.0
+sulawesi selatan,2025,3657527.0
+sulawesi selatan,2026,3921088.0
+sulawesi tengah,2021,2303711.0
+sulawesi tengah,2022,2390739.0
+sulawesi tengah,2023,2599546.0
+sulawesi tengah,2024,2736698.0
+sulawesi tengah,2025,2915000.0
+sulawesi tengah,2026,3179565.0
+sulawesi tenggara,2021,2552015.0
+sulawesi tenggara,2022,2576017.0
+sulawesi tenggara,2023,2758985.0
+sulawesi tenggara,2024,2885964.0
+sulawesi tenggara,2025,3073552.0
+sulawesi tenggara,2026,330649618.0
+sulawesi utara,2021,3310723.0
+sulawesi utara,2022,3310723.0
+sulawesi utara,2023,3485000.0
+sulawesi utara,2024,3545000.0
+sulawesi utara,2025,3775425.0
+sulawesi utara,2026,4002630.0
+sumatera barat,2021,2484041.0
+sumatera barat,2022,2512539.0
+sumatera barat,2023,2742476.0
+sumatera barat,2024,2811449.0
+sumatera barat,2025,2994193.0
+sumatera barat,2026,3182955.0
+sumatera selatan,2021,3144446.0
+sumatera selatan,2022,3144446.0
+sumatera selatan,2023,3404177.0
+sumatera selatan,2024,3456874.0
+sumatera selatan,2025,3681571.0
+sumatera selatan,2026,3942963.0
+sumatera utara,2021,2499423.0
+sumatera utara,2022,2522610.0
+sumatera utara,2023,2710494.0
+sumatera utara,2024,2809915.0
+sumatera utara,2025,2992559.0
+sumatera utara,2026,3228949.0

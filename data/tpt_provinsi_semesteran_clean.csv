@@ -1,0 +1,419 @@
+provinsi,tahun,semester,tpt_persen,periode
+aceh,2021,februari,6.3,2021-02-01
+aceh,2021,agustus,6.3,2021-08-01
+aceh,2022,februari,5.97,2022-02-01
+aceh,2022,agustus,6.17,2022-08-01
+aceh,2023,februari,5.75,2023-02-01
+aceh,2023,agustus,6.03,2023-08-01
+aceh,2024,februari,5.56,2024-02-01
+aceh,2024,agustus,5.75,2024-08-01
+aceh,2025,februari,5.5,2025-02-01
+aceh,2025,agustus,5.64,2025-08-01
+aceh,2026,februari,5.88,2026-02-01
+bali,2021,februari,5.42,2021-02-01
+bali,2021,agustus,5.37,2021-08-01
+bali,2022,februari,4.84,2022-02-01
+bali,2022,agustus,4.8,2022-08-01
+bali,2023,februari,3.73,2023-02-01
+bali,2023,agustus,2.69,2023-08-01
+bali,2024,februari,1.87,2024-02-01
+bali,2024,agustus,1.79,2024-08-01
+bali,2025,februari,1.58,2025-02-01
+bali,2025,agustus,1.49,2025-08-01
+bali,2026,februari,1.59,2026-02-01
+banten,2021,februari,9.01,2021-02-01
+banten,2021,agustus,8.98,2021-08-01
+banten,2022,februari,8.53,2022-02-01
+banten,2022,agustus,8.09,2022-08-01
+banten,2023,februari,7.97,2023-02-01
+banten,2023,agustus,7.52,2023-08-01
+banten,2024,februari,7.02,2024-02-01
+banten,2024,agustus,6.68,2024-08-01
+banten,2025,februari,6.64,2025-02-01
+banten,2025,agustus,6.69,2025-08-01
+banten,2026,februari,6.59,2026-02-01
+bengkulu,2021,februari,3.72,2021-02-01
+bengkulu,2021,agustus,3.65,2021-08-01
+bengkulu,2022,februari,3.39,2022-02-01
+bengkulu,2022,agustus,3.59,2022-08-01
+bengkulu,2023,februari,3.21,2023-02-01
+bengkulu,2023,agustus,3.42,2023-08-01
+bengkulu,2024,februari,3.17,2024-02-01
+bengkulu,2024,agustus,3.11,2024-08-01
+bengkulu,2025,februari,3.24,2025-02-01
+bengkulu,2025,agustus,3.41,2025-08-01
+bengkulu,2026,februari,3.23,2026-02-01
+di yogyakarta,2021,februari,4.28,2021-02-01
+di yogyakarta,2021,agustus,4.56,2021-08-01
+di yogyakarta,2022,februari,3.73,2022-02-01
+di yogyakarta,2022,agustus,4.06,2022-08-01
+di yogyakarta,2023,februari,3.58,2023-02-01
+di yogyakarta,2023,agustus,3.69,2023-08-01
+di yogyakarta,2024,februari,3.24,2024-02-01
+di yogyakarta,2024,agustus,3.48,2024-08-01
+di yogyakarta,2025,februari,3.18,2025-02-01
+di yogyakarta,2025,agustus,3.46,2025-08-01
+di yogyakarta,2026,februari,3.05,2026-02-01
+dki jakarta,2021,februari,8.51,2021-02-01
+dki jakarta,2021,agustus,8.5,2021-08-01
+dki jakarta,2022,februari,8.0,2022-02-01
+dki jakarta,2022,agustus,7.18,2022-08-01
+dki jakarta,2023,februari,7.57,2023-02-01
+dki jakarta,2023,agustus,6.53,2023-08-01
+dki jakarta,2024,februari,6.03,2024-02-01
+dki jakarta,2024,agustus,6.21,2024-08-01
+dki jakarta,2025,februari,6.18,2025-02-01
+dki jakarta,2025,agustus,6.05,2025-08-01
+dki jakarta,2026,februari,6.03,2026-02-01
+gorontalo,2021,februari,3.41,2021-02-01
+gorontalo,2021,agustus,3.01,2021-08-01
+gorontalo,2022,februari,3.25,2022-02-01
+gorontalo,2022,agustus,2.58,2022-08-01
+gorontalo,2023,februari,3.07,2023-02-01
+gorontalo,2023,agustus,3.06,2023-08-01
+gorontalo,2024,februari,3.05,2024-02-01
+gorontalo,2024,agustus,3.13,2024-08-01
+gorontalo,2025,februari,3.12,2025-02-01
+gorontalo,2025,agustus,3.42,2025-08-01
+gorontalo,2026,februari,3.17,2026-02-01
+jambi,2021,februari,4.76,2021-02-01
+jambi,2021,agustus,5.09,2021-08-01
+jambi,2022,februari,4.7,2022-02-01
+jambi,2022,agustus,4.59,2022-08-01
+jambi,2023,februari,4.5,2023-02-01
+jambi,2023,agustus,4.53,2023-08-01
+jambi,2024,februari,4.45,2024-02-01
+jambi,2024,agustus,4.48,2024-08-01
+jambi,2025,februari,4.48,2025-02-01
+jambi,2025,agustus,4.26,2025-08-01
+jambi,2026,februari,3.99,2026-02-01
+jawa barat,2021,februari,8.92,2021-02-01
+jawa barat,2021,agustus,9.82,2021-08-01
+jawa barat,2022,februari,8.35,2022-02-01
+jawa barat,2022,agustus,8.31,2022-08-01
+jawa barat,2023,februari,7.89,2023-02-01
+jawa barat,2023,agustus,7.44,2023-08-01
+jawa barat,2024,februari,6.91,2024-02-01
+jawa barat,2024,agustus,6.75,2024-08-01
+jawa barat,2025,februari,6.74,2025-02-01
+jawa barat,2025,agustus,6.77,2025-08-01
+jawa barat,2026,februari,6.64,2026-02-01
+jawa tengah,2021,februari,5.96,2021-02-01
+jawa tengah,2021,agustus,5.95,2021-08-01
+jawa tengah,2022,februari,5.75,2022-02-01
+jawa tengah,2022,agustus,5.57,2022-08-01
+jawa tengah,2023,februari,5.24,2023-02-01
+jawa tengah,2023,agustus,5.13,2023-08-01
+jawa tengah,2024,februari,4.39,2024-02-01
+jawa tengah,2024,agustus,4.78,2024-08-01
+jawa tengah,2025,februari,4.33,2025-02-01
+jawa tengah,2025,agustus,4.66,2025-08-01
+jawa tengah,2026,februari,4.24,2026-02-01
+jawa timur,2021,februari,5.17,2021-02-01
+jawa timur,2021,agustus,5.74,2021-08-01
+jawa timur,2022,februari,4.81,2022-02-01
+jawa timur,2022,agustus,5.49,2022-08-01
+jawa timur,2023,februari,4.33,2023-02-01
+jawa timur,2023,agustus,4.88,2023-08-01
+jawa timur,2024,februari,3.74,2024-02-01
+jawa timur,2024,agustus,4.19,2024-08-01
+jawa timur,2025,februari,3.61,2025-02-01
+jawa timur,2025,agustus,3.88,2025-08-01
+jawa timur,2026,februari,3.55,2026-02-01
+kalimantan barat,2021,februari,5.73,2021-02-01
+kalimantan barat,2021,agustus,5.82,2021-08-01
+kalimantan barat,2022,februari,4.86,2022-02-01
+kalimantan barat,2022,agustus,5.11,2022-08-01
+kalimantan barat,2023,februari,4.52,2023-02-01
+kalimantan barat,2023,agustus,5.05,2023-08-01
+kalimantan barat,2024,februari,4.2,2024-02-01
+kalimantan barat,2024,agustus,4.86,2024-08-01
+kalimantan barat,2025,februari,4.23,2025-02-01
+kalimantan barat,2025,agustus,4.82,2025-08-01
+kalimantan barat,2026,februari,4.57,2026-02-01
+kalimantan selatan,2021,februari,4.33,2021-02-01
+kalimantan selatan,2021,agustus,4.95,2021-08-01
+kalimantan selatan,2022,februari,4.2,2022-02-01
+kalimantan selatan,2022,agustus,4.74,2022-08-01
+kalimantan selatan,2023,februari,3.95,2023-02-01
+kalimantan selatan,2023,agustus,4.31,2023-08-01
+kalimantan selatan,2024,februari,3.89,2024-02-01
+kalimantan selatan,2024,agustus,4.2,2024-08-01
+kalimantan selatan,2025,februari,3.94,2025-02-01
+kalimantan selatan,2025,agustus,4.16,2025-08-01
+kalimantan selatan,2026,februari,3.8,2026-02-01
+kalimantan tengah,2021,februari,4.25,2021-02-01
+kalimantan tengah,2021,agustus,4.53,2021-08-01
+kalimantan tengah,2022,februari,4.2,2022-02-01
+kalimantan tengah,2022,agustus,4.26,2022-08-01
+kalimantan tengah,2023,februari,3.84,2023-02-01
+kalimantan tengah,2023,agustus,4.1,2023-08-01
+kalimantan tengah,2024,februari,3.67,2024-02-01
+kalimantan tengah,2024,agustus,4.01,2024-08-01
+kalimantan tengah,2025,februari,3.47,2025-02-01
+kalimantan tengah,2025,agustus,3.97,2025-08-01
+kalimantan tengah,2026,februari,3.44,2026-02-01
+kalimantan timur,2021,februari,6.81,2021-02-01
+kalimantan timur,2021,agustus,6.83,2021-08-01
+kalimantan timur,2022,februari,6.77,2022-02-01
+kalimantan timur,2022,agustus,5.71,2022-08-01
+kalimantan timur,2023,februari,6.37,2023-02-01
+kalimantan timur,2023,agustus,5.31,2023-08-01
+kalimantan timur,2024,februari,5.75,2024-02-01
+kalimantan timur,2024,agustus,5.14,2024-08-01
+kalimantan timur,2025,februari,5.33,2025-02-01
+kalimantan timur,2025,agustus,5.18,2025-08-01
+kalimantan timur,2026,februari,5.27,2026-02-01
+kalimantan utara,2021,februari,4.67,2021-02-01
+kalimantan utara,2021,agustus,4.58,2021-08-01
+kalimantan utara,2022,februari,4.62,2022-02-01
+kalimantan utara,2022,agustus,4.33,2022-08-01
+kalimantan utara,2023,februari,4.1,2023-02-01
+kalimantan utara,2023,agustus,4.01,2023-08-01
+kalimantan utara,2024,februari,4.01,2024-02-01
+kalimantan utara,2024,agustus,3.9,2024-08-01
+kalimantan utara,2025,februari,3.9,2025-02-01
+kalimantan utara,2025,agustus,3.85,2025-08-01
+kalimantan utara,2026,februari,3.9,2026-02-01
+kepulauan bangka belitung,2021,februari,5.04,2021-02-01
+kepulauan bangka belitung,2021,agustus,5.03,2021-08-01
+kepulauan bangka belitung,2022,februari,4.18,2022-02-01
+kepulauan bangka belitung,2022,agustus,4.77,2022-08-01
+kepulauan bangka belitung,2023,februari,3.89,2023-02-01
+kepulauan bangka belitung,2023,agustus,4.56,2023-08-01
+kepulauan bangka belitung,2024,februari,3.85,2024-02-01
+kepulauan bangka belitung,2024,agustus,4.63,2024-08-01
+kepulauan bangka belitung,2025,februari,4.17,2025-02-01
+kepulauan bangka belitung,2025,agustus,4.45,2025-08-01
+kepulauan bangka belitung,2026,februari,4.15,2026-02-01
+kepulauan riau,2021,februari,10.12,2021-02-01
+kepulauan riau,2021,agustus,9.91,2021-08-01
+kepulauan riau,2022,februari,8.02,2022-02-01
+kepulauan riau,2022,agustus,8.23,2022-08-01
+kepulauan riau,2023,februari,7.61,2023-02-01
+kepulauan riau,2023,agustus,6.8,2023-08-01
+kepulauan riau,2024,februari,6.94,2024-02-01
+kepulauan riau,2024,agustus,6.39,2024-08-01
+kepulauan riau,2025,februari,6.89,2025-02-01
+kepulauan riau,2025,agustus,6.45,2025-08-01
+kepulauan riau,2026,februari,6.87,2026-02-01
+lampung,2021,februari,4.54,2021-02-01
+lampung,2021,agustus,4.69,2021-08-01
+lampung,2022,februari,4.31,2022-02-01
+lampung,2022,agustus,4.52,2022-08-01
+lampung,2023,februari,4.18,2023-02-01
+lampung,2023,agustus,4.23,2023-08-01
+lampung,2024,februari,4.12,2024-02-01
+lampung,2024,agustus,4.19,2024-08-01
+lampung,2025,februari,4.07,2025-02-01
+lampung,2025,agustus,4.21,2025-08-01
+lampung,2026,februari,3.95,2026-02-01
+maluku,2021,februari,6.73,2021-02-01
+maluku,2021,agustus,6.93,2021-08-01
+maluku,2022,februari,6.44,2022-02-01
+maluku,2022,agustus,6.88,2022-08-01
+maluku,2023,februari,6.08,2023-02-01
+maluku,2023,agustus,6.31,2023-08-01
+maluku,2024,februari,5.96,2024-02-01
+maluku,2024,agustus,6.11,2024-08-01
+maluku,2025,februari,5.95,2025-02-01
+maluku,2025,agustus,6.27,2025-08-01
+maluku,2026,februari,5.8,2026-02-01
+maluku utara,2021,februari,5.06,2021-02-01
+maluku utara,2021,agustus,4.71,2021-08-01
+maluku utara,2022,februari,4.98,2022-02-01
+maluku utara,2022,agustus,3.98,2022-08-01
+maluku utara,2023,februari,4.6,2023-02-01
+maluku utara,2023,agustus,4.31,2023-08-01
+maluku utara,2024,februari,4.16,2024-02-01
+maluku utara,2024,agustus,4.03,2024-08-01
+maluku utara,2025,februari,4.26,2025-02-01
+maluku utara,2025,agustus,4.55,2025-08-01
+maluku utara,2026,februari,4.46,2026-02-01
+nusa tenggara barat,2021,februari,3.97,2021-02-01
+nusa tenggara barat,2021,agustus,3.01,2021-08-01
+nusa tenggara barat,2022,februari,3.92,2022-02-01
+nusa tenggara barat,2022,agustus,2.89,2022-08-01
+nusa tenggara barat,2023,februari,3.73,2023-02-01
+nusa tenggara barat,2023,agustus,2.8,2023-08-01
+nusa tenggara barat,2024,februari,3.3,2024-02-01
+nusa tenggara barat,2024,agustus,2.73,2024-08-01
+nusa tenggara barat,2025,februari,3.22,2025-02-01
+nusa tenggara barat,2025,agustus,3.06,2025-08-01
+nusa tenggara barat,2026,februari,2.99,2026-02-01
+nusa tenggara timur,2021,februari,3.38,2021-02-01
+nusa tenggara timur,2021,agustus,3.77,2021-08-01
+nusa tenggara timur,2022,februari,3.3,2022-02-01
+nusa tenggara timur,2022,agustus,3.54,2022-08-01
+nusa tenggara timur,2023,februari,3.1,2023-02-01
+nusa tenggara timur,2023,agustus,3.14,2023-08-01
+nusa tenggara timur,2024,februari,3.17,2024-02-01
+nusa tenggara timur,2024,agustus,3.02,2024-08-01
+nusa tenggara timur,2025,februari,3.23,2025-02-01
+nusa tenggara timur,2025,agustus,3.31,2025-08-01
+nusa tenggara timur,2026,februari,3.16,2026-02-01
+papua,2021,februari,3.77,2021-02-01
+papua,2021,agustus,3.33,2021-08-01
+papua,2022,februari,3.6,2022-02-01
+papua,2022,agustus,2.83,2022-08-01
+papua,2023,februari,3.49,2023-02-01
+papua,2023,agustus,2.67,2023-08-01
+papua,2024,februari,5.81,2024-02-01
+papua,2024,agustus,6.48,2024-08-01
+papua,2025,februari,6.92,2025-02-01
+papua,2025,agustus,6.96,2025-08-01
+papua,2026,februari,7.02,2026-02-01
+papua barat,2021,februari,6.18,2021-02-01
+papua barat,2021,agustus,5.84,2021-08-01
+papua barat,2022,februari,5.78,2022-02-01
+papua barat,2022,agustus,5.37,2022-08-01
+papua barat,2023,februari,5.53,2023-02-01
+papua barat,2023,agustus,5.38,2023-08-01
+papua barat,2024,februari,4.31,2024-02-01
+papua barat,2024,agustus,4.13,2024-08-01
+papua barat,2025,februari,4.21,2025-02-01
+papua barat,2025,agustus,4.55,2025-08-01
+papua barat,2026,februari,4.1,2026-02-01
+papua barat daya,2021,februari,,2021-02-01
+papua barat daya,2021,agustus,,2021-08-01
+papua barat daya,2022,februari,,2022-02-01
+papua barat daya,2022,agustus,,2022-08-01
+papua barat daya,2023,februari,,2023-02-01
+papua barat daya,2023,agustus,,2023-08-01
+papua barat daya,2024,februari,6.02,2024-02-01
+papua barat daya,2024,agustus,6.48,2024-08-01
+papua barat daya,2025,februari,6.61,2025-02-01
+papua barat daya,2025,agustus,6.85,2025-08-01
+papua barat daya,2026,februari,6.41,2026-02-01
+papua pegunungan,2021,februari,,2021-02-01
+papua pegunungan,2021,agustus,,2021-08-01
+papua pegunungan,2022,februari,,2022-02-01
+papua pegunungan,2022,agustus,,2022-08-01
+papua pegunungan,2023,februari,,2023-02-01
+papua pegunungan,2023,agustus,,2023-08-01
+papua pegunungan,2024,februari,1.18,2024-02-01
+papua pegunungan,2024,agustus,1.32,2024-08-01
+papua pegunungan,2025,februari,1.68,2025-02-01
+papua pegunungan,2025,agustus,1.68,2025-08-01
+papua pegunungan,2026,februari,1.7,2026-02-01
+papua selatan,2021,februari,,2021-02-01
+papua selatan,2021,agustus,,2021-08-01
+papua selatan,2022,februari,,2022-02-01
+papua selatan,2022,agustus,,2022-08-01
+papua selatan,2023,februari,,2023-02-01
+papua selatan,2023,agustus,,2023-08-01
+papua selatan,2024,februari,4.75,2024-02-01
+papua selatan,2024,agustus,4.05,2024-08-01
+papua selatan,2025,februari,4.9,2025-02-01
+papua selatan,2025,agustus,4.04,2025-08-01
+papua selatan,2026,februari,5.25,2026-02-01
+papua tengah,2021,februari,,2021-02-01
+papua tengah,2021,agustus,,2021-08-01
+papua tengah,2022,februari,,2022-02-01
+papua tengah,2022,agustus,,2022-08-01
+papua tengah,2023,februari,,2023-02-01
+papua tengah,2023,agustus,,2023-08-01
+papua tengah,2024,februari,2.49,2024-02-01
+papua tengah,2024,agustus,2.75,2024-08-01
+papua tengah,2025,februari,3.55,2025-02-01
+papua tengah,2025,agustus,3.62,2025-08-01
+papua tengah,2026,februari,3.83,2026-02-01
+riau,2021,februari,4.96,2021-02-01
+riau,2021,agustus,4.42,2021-08-01
+riau,2022,februari,4.4,2022-02-01
+riau,2022,agustus,4.37,2022-08-01
+riau,2023,februari,4.25,2023-02-01
+riau,2023,agustus,4.23,2023-08-01
+riau,2024,februari,3.85,2024-02-01
+riau,2024,agustus,3.7,2024-08-01
+riau,2025,februari,4.12,2025-02-01
+riau,2025,agustus,4.16,2025-08-01
+riau,2026,februari,4.09,2026-02-01
+sulawesi barat,2021,februari,3.28,2021-02-01
+sulawesi barat,2021,agustus,3.13,2021-08-01
+sulawesi barat,2022,februari,3.11,2022-02-01
+sulawesi barat,2022,agustus,2.34,2022-08-01
+sulawesi barat,2023,februari,3.04,2023-02-01
+sulawesi barat,2023,agustus,2.27,2023-08-01
+sulawesi barat,2024,februari,3.02,2024-02-01
+sulawesi barat,2024,agustus,2.68,2024-08-01
+sulawesi barat,2025,februari,3.17,2025-02-01
+sulawesi barat,2025,agustus,2.86,2025-08-01
+sulawesi barat,2026,februari,2.93,2026-02-01
+sulawesi selatan,2021,februari,5.79,2021-02-01
+sulawesi selatan,2021,agustus,5.72,2021-08-01
+sulawesi selatan,2022,februari,5.75,2022-02-01
+sulawesi selatan,2022,agustus,4.51,2022-08-01
+sulawesi selatan,2023,februari,5.26,2023-02-01
+sulawesi selatan,2023,agustus,4.33,2023-08-01
+sulawesi selatan,2024,februari,4.9,2024-02-01
+sulawesi selatan,2024,agustus,4.19,2024-08-01
+sulawesi selatan,2025,februari,4.96,2025-02-01
+sulawesi selatan,2025,agustus,4.21,2025-08-01
+sulawesi selatan,2026,februari,4.95,2026-02-01
+sulawesi tengah,2021,februari,3.73,2021-02-01
+sulawesi tengah,2021,agustus,3.75,2021-08-01
+sulawesi tengah,2022,februari,3.67,2022-02-01
+sulawesi tengah,2022,agustus,3.0,2022-08-01
+sulawesi tengah,2023,februari,3.49,2023-02-01
+sulawesi tengah,2023,agustus,2.95,2023-08-01
+sulawesi tengah,2024,februari,3.15,2024-02-01
+sulawesi tengah,2024,agustus,2.94,2024-08-01
+sulawesi tengah,2025,februari,3.02,2025-02-01
+sulawesi tengah,2025,agustus,2.92,2025-08-01
+sulawesi tengah,2026,februari,2.95,2026-02-01
+sulawesi tenggara,2021,februari,4.22,2021-02-01
+sulawesi tenggara,2021,agustus,3.92,2021-08-01
+sulawesi tenggara,2022,februari,3.86,2022-02-01
+sulawesi tenggara,2022,agustus,3.36,2022-08-01
+sulawesi tenggara,2023,februari,3.66,2023-02-01
+sulawesi tenggara,2023,agustus,3.15,2023-08-01
+sulawesi tenggara,2024,februari,3.22,2024-02-01
+sulawesi tenggara,2024,agustus,3.09,2024-08-01
+sulawesi tenggara,2025,februari,3.27,2025-02-01
+sulawesi tenggara,2025,agustus,3.31,2025-08-01
+sulawesi tenggara,2026,februari,3.25,2026-02-01
+sulawesi utara,2021,februari,7.28,2021-02-01
+sulawesi utara,2021,agustus,7.06,2021-08-01
+sulawesi utara,2022,februari,6.51,2022-02-01
+sulawesi utara,2022,agustus,6.61,2022-08-01
+sulawesi utara,2023,februari,6.19,2023-02-01
+sulawesi utara,2023,agustus,6.1,2023-08-01
+sulawesi utara,2024,februari,5.98,2024-02-01
+sulawesi utara,2024,agustus,5.85,2024-08-01
+sulawesi utara,2025,februari,6.03,2025-02-01
+sulawesi utara,2025,agustus,5.99,2025-08-01
+sulawesi utara,2026,februari,5.75,2026-02-01
+sumatera barat,2021,februari,6.67,2021-02-01
+sumatera barat,2021,agustus,6.52,2021-08-01
+sumatera barat,2022,februari,6.17,2022-02-01
+sumatera barat,2022,agustus,6.28,2022-08-01
+sumatera barat,2023,februari,5.9,2023-02-01
+sumatera barat,2023,agustus,5.94,2023-08-01
+sumatera barat,2024,februari,5.79,2024-02-01
+sumatera barat,2024,agustus,5.75,2024-08-01
+sumatera barat,2025,februari,5.69,2025-02-01
+sumatera barat,2025,agustus,5.62,2025-08-01
+sumatera barat,2026,februari,5.51,2026-02-01
+sumatera selatan,2021,februari,5.17,2021-02-01
+sumatera selatan,2021,agustus,4.98,2021-08-01
+sumatera selatan,2022,februari,4.74,2022-02-01
+sumatera selatan,2022,agustus,4.63,2022-08-01
+sumatera selatan,2023,februari,4.53,2023-02-01
+sumatera selatan,2023,agustus,4.11,2023-08-01
+sumatera selatan,2024,februari,3.97,2024-02-01
+sumatera selatan,2024,agustus,3.86,2024-08-01
+sumatera selatan,2025,februari,3.89,2025-02-01
+sumatera selatan,2025,agustus,3.69,2025-08-01
+sumatera selatan,2026,februari,3.59,2026-02-01
+sumatera utara,2021,februari,6.01,2021-02-01
+sumatera utara,2021,agustus,6.33,2021-08-01
+sumatera utara,2022,februari,5.47,2022-02-01
+sumatera utara,2022,agustus,6.16,2022-08-01
+sumatera utara,2023,februari,5.24,2023-02-01
+sumatera utara,2023,agustus,5.89,2023-08-01
+sumatera utara,2024,februari,5.1,2024-02-01
+sumatera utara,2024,agustus,5.6,2024-08-01
+sumatera utara,2025,februari,5.05,2025-02-01
+sumatera utara,2025,agustus,5.32,2025-08-01
+sumatera utara,2026,februari,5.01,2026-02-01
