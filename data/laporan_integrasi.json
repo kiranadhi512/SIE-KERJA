@@ -1,0 +1,103 @@
+{
+  "tpt": {
+    "baris": 418,
+    "kolom": 5,
+    "missing": 24,
+    "duplikasi_kunci": 0,
+    "provinsi": 38,
+    "tahun": "2021-2026"
+  },
+  "pdrb": {
+    "baris": 190,
+    "kolom": 3,
+    "missing": 8,
+    "duplikasi_kunci": 0,
+    "provinsi": 38,
+    "tahun": "2021-2025"
+  },
+  "ump": {
+    "baris": 228,
+    "kolom": 3,
+    "missing": 13,
+    "duplikasi_kunci": 0,
+    "provinsi": 38,
+    "tahun": "2021-2026"
+  },
+  "dikeluarkan_2026": {
+    "tpt": 38,
+    "ump": 38
+  },
+  "tpt_tahunan": {
+    "baris": 178,
+    "kolom": 6,
+    "missing": 0,
+    "duplikasi_kunci": 0,
+    "provinsi": 38,
+    "tahun": "2021-2025"
+  },
+  "tanpa_pasangan": {
+    "tpt_tanpa_pdrb": 0,
+    "tpt_tanpa_ump": 0,
+    "pdrb_tanpa_tpt": 12,
+    "ump_tanpa_tpt": 12
+  },
+  "hasil": {
+    "baris": 178,
+    "kolom": 9,
+    "missing": 40,
+    "duplikasi_kunci": 0,
+    "provinsi": 38,
+    "tahun": "2021-2025",
+    "missing_per_kolom": {
+      "ump_rp": 1,
+      "ump_yoy_persen": 39
+    }
+  },
+  "sampel": [
+    {
+      "provinsi": "aceh",
+      "tahun": 2022,
+      "tpt_feb": 5.97,
+      "tpt_agu": 6.17,
+      "pdrb": 4.21,
+      "ump": 3166460.0,
+      "cocok": true
+    },
+    {
+      "provinsi": "dki jakarta",
+      "tahun": 2024,
+      "tpt_feb": 6.03,
+      "tpt_agu": 6.21,
+      "pdrb": 4.91,
+      "ump": 5067381.0,
+      "cocok": true
+    },
+    {
+      "provinsi": "papua pegunungan",
+      "tahun": 2025,
+      "tpt_feb": 1.68,
+      "tpt_agu": 1.68,
+      "pdrb": 3.75,
+      "ump": null,
+      "cocok": true
+    },
+    {
+      "provinsi": "bali",
+      "tahun": 2023,
+      "tpt_feb": 3.73,
+      "tpt_agu": 2.69,
+      "pdrb": 5.72,
+      "ump": 2713672.0,
+      "cocok": true
+    },
+    {
+      "provinsi": "jawa barat",
+      "tahun": 2025,
+      "tpt_feb": 6.74,
+      "tpt_agu": 6.77,
+      "pdrb": 5.32,
+      "ump": 2191232.0,
+      "cocok": true
+    }
+  ]
+}

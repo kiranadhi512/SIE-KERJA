@@ -68,3 +68,6 @@ Dashboard meminta masuk. Akun disimpan di `db/auth.sqlite` (dibuat otomatis, ind
 
 ## Pemeriksaan data saat dimuat
 `validasi.py` memeriksa tiap CSV: berkas ada dan terbaca, kolom wajib lengkap, kolom angka benar-benar angka, nilai dalam rentang wajar, duplikat, dan nilai kosong. Galat pada berkas yang dipakai menghentikan aplikasi dengan pesan jelas; peringatan hanya ditampilkan. Hasilnya terlihat di halaman Tentang & Metodologi.
+
+## Halaman Unggah & Periksa Data
+Unggah CSV (kolom wajib `provinsi` dan `tpt_persen`); aplikasi menampilkan jumlah baris/kolom, pratinjau, hasil pemeriksaan, grafik 10 provinsi teratas, dan ringkasan deskriptif. Contoh file valid dan tidak valid ada di `data/contoh/` dan dapat diunduh dari halaman itu. File unggahan tidak disimpan.

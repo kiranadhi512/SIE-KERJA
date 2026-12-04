@@ -101,7 +101,7 @@ def _panel_dari_db():
 def load_panel():
     """Panel provinsi-tahun. Kenaikan UMP dihitung ulang dari UMP: bila UMP tahun ini atau
     tahun lalu kosong, kenaikannya kosong (memperbaiki nilai 0,0 palsu pada Papua Pegunungan 2025)."""
-    d = _panel_dari_db() if _db() else pd.read_csv(DATA / "panel_provinsi_tahunan_2021_2025.csv")
+    d = _panel_dari_db() if _db() else pd.read_csv(DATA / "dataset_terintegrasi_provinsi_tahun.csv")
     d = d.sort_values(["provinsi", "tahun"]).reset_index(drop=True)
     prev = d.groupby("provinsi")["ump_rp"].shift(1)
     d["ump_yoy_persen"] = (d["ump_rp"] / prev - 1) * 100
