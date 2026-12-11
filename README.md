@@ -68,3 +68,10 @@ Dashboard meminta masuk. Akun disimpan di `db/auth.sqlite` (dibuat otomatis, ind
 
 ## Pemeriksaan data saat dimuat
 `validasi.py` memeriksa tiap CSV: berkas ada dan terbaca, kolom wajib lengkap, kolom angka benar-benar angka, nilai dalam rentang wajar, duplikat, dan nilai kosong. Galat pada berkas yang dipakai menghentikan aplikasi dengan pesan jelas; peringatan hanya ditampilkan. Hasilnya terlihat di halaman Tentang & Metodologi.
+
+## Halaman Unggah & Periksa Data
+Unggah CSV (kolom wajib `provinsi` dan `tpt_persen`); aplikasi menampilkan jumlah baris/kolom, pratinjau, hasil pemeriksaan, grafik 10 provinsi teratas, dan ringkasan deskriptif. Contoh file valid dan tidak valid ada di `data/contoh/` dan dapat diunduh dari halaman itu. File unggahan tidak disimpan.
+
+## Halaman Dukungan Keputusan (Minggu 12)
+Weighted Sum Model (WSM) untuk memprioritaskan provinsi pada program pilot pelatihan dan penempatan kerja. Logika ada di `keputusan.py` (tanpa Streamlit): kriteria C1–C4 dari `dataset_terintegrasi_provinsi_tahun.csv`, normalisasi rasio (benefit: x/max, cost: min/x), skor V = Σ w·r. Halaman menampilkan peringkat, kontribusi kriteria, uji sensitivitas lima skenario bobot, simulasi bobot acak, matriks keputusan, dan keterbatasan. Bobot adalah asumsi ilustratif yang dapat diubah pengguna.
+Menghitung ulang di terminal: `python -c "import keputusan as k, pandas as pd; d=pd.read_csv('data/dataset_terintegrasi_provinsi_tahun.csv'); X=k.matriks(d,k.kandidat(d,2025,5),2025); print(k.hitung(X,{c:v['bobot'] for c,v in k.KRITERIA.items()}))"`

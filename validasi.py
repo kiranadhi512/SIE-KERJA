@@ -13,6 +13,9 @@ SKEMA = {
     "panel_provinsi_tahunan_2021_2025.csv": (["provinsi", "tahun", "tpt_feb", "tpt_agu", "tpt_rata2", "pdrb_growth_persen", "ump_rp"],
                                             ["tahun", "tpt_feb", "tpt_agu", "tpt_rata2", "pdrb_growth_persen", "ump_rp"],
                                             {"tpt_rata2": (0, 100), "ump_rp": (0, 1e8)}, ["provinsi", "tahun"]),
+    "dataset_terintegrasi_provinsi_tahun.csv": (["provinsi", "tahun", "tpt_feb", "tpt_agu", "tpt_rata2", "pdrb_growth_persen", "ump_rp"],
+                                                ["tahun", "tpt_feb", "tpt_agu", "tpt_rata2", "pdrb_growth_persen", "ump_rp"],
+                                                {"tpt_rata2": (0, 100), "ump_rp": (0, 1e8)}, ["provinsi", "tahun"]),
     "pdrb_provinsi_clean.csv": (["provinsi", "pdrb_growth_persen", "tahun"], ["pdrb_growth_persen", "tahun"], {}, ["provinsi", "tahun"]),
     "ump_provinsi_clean.csv": (["provinsi", "tahun", "ump_rp"], ["tahun", "ump_rp"], {"ump_rp": (0, 1e8)}, ["provinsi", "tahun"]),
     "pengangguran_umur_clean.csv": (["golongan_umur", "tahun", "jumlah_pengangguran", "semester", "periode"], ["tahun", "jumlah_pengangguran"],
@@ -28,7 +31,7 @@ SKEMA = {
 
 
 # berkas yang benar-benar dibaca aplikasi (mode CSV); galat pada berkas lain hanya ditampilkan, tidak menghentikan aplikasi
-DIPAKAI = ["nasional_clean.csv", "tpt_provinsi_semesteran_clean.csv", "panel_provinsi_tahunan_2021_2025.csv", "pengangguran_umur_clean.csv",
+DIPAKAI = ["nasional_clean.csv", "tpt_provinsi_semesteran_clean.csv", "dataset_terintegrasi_provinsi_tahun.csv", "pengangguran_umur_clean.csv",
            "tpt_pendidikan_clean.csv", "hasil_regresi_minggu6.csv", "karirhub_2025.csv", "kompetitor.csv", "platform_lowongan.csv"]
 
 
@@ -90,3 +93,49 @@ def periksa_semua(daftar=None, folder=None):
 def galat_saja(hasil):
     """Galat yang menghentikan aplikasi: hanya pada berkas yang dipakai."""
     return [h for h in hasil if h["status"] == "Galat" and h["dipakai"]]
+
+
+# ---------------------------------------------------------------- Unggahan pengguna
+WAJIB_UNGGAH = ["provinsi", "tpt_persen"]
+
+
+def periksa_unggahan(d, provinsi_dikenal=None):
+    """Periksa DataFrame unggahan. Kembalikan (df_bersih, galat[], peringatan[]).
+    Nama kolom dinormalkan (huruf kecil, spasi dipangkas). Galat: kolom wajib hilang, kolom angka bukan angka, nilai di luar 0-100, data kosong.
+    Peringatan: baris kosong dibuang, duplikat, nama provinsi tidak dikenal."""
+    galat, peringatan = [], []
+    if d is None or len(d) == 0:
+        return None, ["berkas tidak berisi baris data"], []
+    d = d.copy()
+    d.columns = [str(c).strip().lower() for c in d.columns]
+    hilang = [c for c in WAJIB_UNGGAH if c not in d.columns]
+    if hilang:
+        galat.append("kolom wajib hilang: " + ", ".join(hilang) + ". Kolom yang ditemukan: " + ", ".join(d.columns))
+        return None, galat, peringatan
+    num = pd.to_numeric(d["tpt_persen"], errors="coerce")
+    rusak = int((num.isna() & d["tpt_persen"].notna()).sum())
+    if rusak:
+        galat.append(f"kolom 'tpt_persen' berisi {rusak} nilai bukan angka")
+    luar = int(((num < 0) | (num > 100)).sum())
+    if luar:
+        galat.append(f"kolom 'tpt_persen' punya {luar} nilai di luar rentang 0–100")
+    if galat:
+        return None, galat, peringatan
+    d["tpt_persen"] = num
+    kosong = int(d["provinsi"].isna().sum() + d["tpt_persen"].isna().sum())
+    d = d.dropna(subset=["provinsi", "tpt_persen"])
+    if kosong:
+        peringatan.append(f"{kosong} nilai kosong pada kolom wajib; barisnya diabaikan")
+    if len(d) == 0:
+        return None, ["tidak ada baris yang lengkap setelah baris kosong dibuang"], peringatan
+    d["provinsi"] = d["provinsi"].astype(str).str.strip()
+    kunci = ["provinsi"] + [c for c in ("periode", "tahun") if c in d.columns][:1]
+    dup = int(d.duplicated(kunci).sum())
+    if dup:
+        peringatan.append(f"{dup} baris duplikat menurut {', '.join(kunci)}; analisis memakai rata-rata per provinsi")
+    if provinsi_dikenal:
+        dikenal = {p.lower() for p in provinsi_dikenal}
+        asing = sorted({p for p in d["provinsi"] if p.lower() not in dikenal})
+        if asing:
+            peringatan.append(f"{len(asing)} nama provinsi tidak dikenal: " + ", ".join(asing[:5]) + (" ..." if len(asing) > 5 else ""))
+    return d, galat, peringatan

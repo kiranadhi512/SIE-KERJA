@@ -1,12 +1,14 @@
 """Dashboard Intelijen Ekonomi Ketenagakerjaan (prototipe). Tata letak mengikuti wireframe Minggu 9.
 Jalankan:  streamlit run app.py
 """
+from pathlib import Path
 import pandas as pd
 import streamlit as st
 import auth
 import sie_data as sd
 import ui
 import validasi
+import keputusan as kp
 import koneksi
 
 st.set_page_config(page_title="Dashboard SIE-KERJA", layout="wide")
@@ -51,7 +53,7 @@ def html(s):
     st.markdown(s, unsafe_allow_html=True)
 
 
-HALAMAN = ["Ringkasan Nasional", "Tren & Provinsi", "Pasar & Kompetitor", "Hasil Intelijen & Rekomendasi", "Bandingkan Provinsi", "Tentang & Metodologi"]
+HALAMAN = ["Ringkasan Nasional", "Tren & Provinsi", "Pasar & Kompetitor", "Hasil Intelijen & Rekomendasi", "Dukungan Keputusan", "Bandingkan Provinsi", "Unggah & Periksa Data", "Tentang & Metodologi"]
 st.session_state.setdefault("nav", HALAMAN[0])
 
 
@@ -406,7 +408,7 @@ def tab_intelijen():
             if D["pdf"]:
                 st.download_button("Unduh laporan (PDF)", D["pdf"], "ringkasan_intelijen.pdf", "application/pdf", use_container_width=True)
             st.download_button("Unduh laporan (Markdown)", sd.laporan_markdown().encode("utf-8"), "ringkasan_intelijen.md", "text/markdown", use_container_width=True)
-            st.download_button("Data pendukung (CSV)", D["panel"].to_csv(index=False).encode("utf-8"), "panel_provinsi.csv", "text/csv", use_container_width=True)
+            st.download_button("Data pendukung (CSV)", D["panel"].to_csv(index=False).encode("utf-8"), "dataset_terintegrasi_provinsi_tahun.csv", "text/csv", use_container_width=True)
         with st.expander("Hasil regresi efek tetap (Minggu 6)"):
             st.dataframe(D["reg"].rename(columns={"model": "Model", "variabel": "Variabel", "koef": "Koefisien", "se": "Galat baku",
                                                  "p": "p-value", "n": "n", "provinsi": "Provinsi"}), hide_index=True)
@@ -494,6 +496,7 @@ def tab_tentang():
 **Sumber data.**
 - BPS Sakernas: TPT nasional, provinsi (Februari dan Agustus), pendidikan, dan umur; PDRB provinsi.
 - UMP provinsi: Kemnaker dan SK Gubernur, disusun kelompok.
+- Dataset terintegrasi provinsi-tahun 2021–2025 (178 baris) dibangun oleh `integrasi.py` dari tabel TPT, PDRB, dan UMP dengan kunci provinsi + tahun (Minggu 11).
 - Karirhub (Kemnaker) via Goodstats: lowongan dan pencari kerja per triwulan 2025.
 - Matriks kompetitor: sumber publik (lihat lampiran Minggu 7).
 - Semua file ada di folder `data/`; data ini statis, bukan data langsung.
@@ -522,7 +525,7 @@ def tab_tentang():
     with st.container(border=True):
         html(ui.judul("Laporkan data keliru atau beri masukan", "Laporan tersimpan di database dan dapat Anda lihat di bawah"))
         with st.form("form_umpan"):
-            h = st.selectbox("Halaman terkait", HALAMAN[:5], key="u_hal")
+            h = st.selectbox("Halaman terkait", HALAMAN[:-1], key="u_hal")
             j = st.selectbox("Jenis", ["Data keliru", "Saran fitur", "Tampilan bermasalah", "Lainnya"], key="u_jenis")
             p = st.text_area("Pesan", max_chars=1000, key="u_pesan")
             kirim = st.form_submit_button("Kirim")
@@ -535,6 +538,150 @@ def tab_tentang():
             st.dataframe(pd.DataFrame(riwayat).rename(columns={"halaman": "Halaman", "jenis": "Jenis", "pesan": "Pesan", "dibuat": "Waktu (UTC)"}),
                          hide_index=True, use_container_width=True)
 
+# ---------------------------------------------------------------- Halaman: Unggah data
+CONTOH = Path(__file__).parent / "data" / "contoh"
+BATAS_MB = 5
+
+
+def tab_unggah():
+    html(ui.judul("Unggah dan periksa dataset", "Unggah CSV berisi TPT per provinsi; aplikasi memeriksa kolom wajib, menampilkan pratinjau, grafik, dan ringkasan"))
+    with st.container(border=True):
+        st.markdown("**Kolom wajib:** `provinsi` dan `tpt_persen` (angka 0–100). Kolom lain, misalnya `periode`, boleh ada dan akan tampil di pratinjau. "
+                    f"Format CSV, maksimal {BATAS_MB} MB. File tidak disimpan di server; hanya dibaca selama sesi ini.")
+        c1, c2, c3 = st.columns(3)
+        for kol, nama, label in [(c1, "contoh_valid.csv", "Unduh contoh file valid"),
+                                 (c2, "contoh_tidak_valid_kolom.csv", "Unduh contoh: kolom hilang"),
+                                 (c3, "contoh_tidak_valid_nilai.csv", "Unduh contoh: nilai salah")]:
+            kol.download_button(label, (CONTOH / nama).read_bytes(), file_name=nama, mime="text/csv", key=f"dl_{nama}", use_container_width=True)
+        f = st.file_uploader("Pilih berkas CSV", type=["csv"], key="u_file")
+    if f is None:
+        st.info("Belum ada berkas. Unduh salah satu contoh di atas, lalu unggah untuk mencoba input valid dan tidak valid.")
+        return
+    if f.size > BATAS_MB * 1024 * 1024:
+        st.error(f"Berkas terlalu besar ({f.size / 1024 / 1024:.1f} MB). Batas {BATAS_MB} MB.")
+        return
+    try:
+        mentah = pd.read_csv(f, sep=None, engine="python", encoding="utf-8-sig")
+    except Exception as ex:
+        st.error(f"Berkas tidak dapat dibaca sebagai CSV ({type(ex).__name__}). Pastikan formatnya CSV berencoding UTF-8.")
+        return
+    with st.container(border=True):
+        html(ui.judul("Ringkasan berkas"))
+        m1, m2, m3 = st.columns(3)
+        m1.metric("Jumlah baris", f"{len(mentah):,}".replace(",", "."))
+        m2.metric("Jumlah kolom", len(mentah.columns))
+        m3.metric("Nama berkas", f.name)
+        st.markdown("**Pratinjau (10 baris pertama):**")
+        st.dataframe(mentah.head(10), hide_index=True, use_container_width=True)
+    bersih, galat, peringatan = validasi.periksa_unggahan(mentah, SEMUA_PROV)
+    with st.container(border=True):
+        html(ui.judul("Hasil pemeriksaan"))
+        if galat:
+            st.error("Berkas tidak lolos pemeriksaan:")
+            for g in galat:
+                st.markdown(f"- {g}")
+            st.caption("Perbaiki berkas lalu unggah ulang. Grafik dan ringkasan tidak ditampilkan dari data yang tidak valid.")
+            return
+        st.success(f"Berkas lolos pemeriksaan: {len(bersih)} baris dipakai.")
+        for p in peringatan:
+            st.warning(p)
+    rata = bersih.groupby("provinsi")["tpt_persen"].mean().sort_values(ascending=False)
+    with st.container(border=True):
+        html(ui.judul("Grafik: provinsi dengan TPT tertinggi", "Sepuluh provinsi teratas dari berkas yang diunggah"))
+        try:
+            st.bar_chart(rata.head(10), horizontal=True)
+        except TypeError:  # Streamlit lama tanpa parameter horizontal
+            st.bar_chart(rata.head(10))
+    with st.container(border=True):
+        html(ui.judul("Ringkasan deskriptif"))
+        tertinggi, terendah = rata.index[0], rata.index[-1]
+        st.markdown(f"- Jumlah provinsi dalam berkas: **{len(rata)}**; rata-rata TPT **{sd.fmt(rata.mean())}%**.\n"
+                    f"- TPT tertinggi: **{tertinggi}** ({sd.fmt(rata.iloc[0])}%); terendah: **{terendah}** ({sd.fmt(rata.iloc[-1])}%).\n"
+                    f"- Selisih tertinggi dan terendah: **{sd.fmt(rata.iloc[0] - rata.iloc[-1])} poin**.")
+        st.caption(f"Pembanding: TPT nasional {LABEL[PERIODE[-1]]} sebesar {sd.fmt(D['ring']['tpt_terakhir'])}%. Hanya pembanding kasar; periode dan cakupan berkas Anda bisa berbeda.")
+
+
+
+# ---------------------------------------------------------------- Dukungan Keputusan (Minggu 12)
+def tab_keputusan():
+    panel = D["panel"]
+    html(ui.judul("Dukungan Keputusan: prioritas provinsi untuk program pilot pelatihan dan penempatan kerja",
+                  "Weighted Sum Model (WSM) pada data terintegrasi. Skor membantu mengurutkan prioritas, bukan memutuskan secara otomatis."))
+    html(ui.note("Label data", "Nilai kriteria berasal dari data aktual (BPS, dataset terintegrasi). Bobot adalah ASUMSI ILUSTRATIF yang ditetapkan kelompok "
+                 "dan dapat Anda ubah; belum divalidasi pemangku kepentingan.", "warn"))
+    tahun_pil = sorted(t for t in panel["tahun"].unique() if t > panel["tahun"].min())
+    nama_ke_kode = dict(zip(panel["provinsi_nama"], panel["provinsi"]))
+    with st.container(border=True):
+        c1, c2 = st.columns([1, 3])
+        tahun = c1.selectbox("Tahun analisis", tahun_pil, index=len(tahun_pil) - 1, key="k_thn")
+        awal = [sd.nama(p) for p in kp.kandidat(panel, tahun, 5)]
+        pilih = c2.multiselect("Alternatif (provinsi yang dinilai, minimal 2)", sorted(nama_ke_kode), default=awal, key=f"k_alt_{tahun}",
+                               help="Bawaan: lima provinsi dengan TPT rata-rata tertinggi pada tahun analisis.")
+        preset = st.selectbox("Skenario bobot", list(kp.SKENARIO), key="k_preset")
+        w_awal = kp.SKENARIO[preset]
+        cols = st.columns(len(kp.KODE))
+        bobot = {}
+        for col, k in zip(cols, kp.KODE):
+            info = kp.KRITERIA[k]
+            bobot[k] = col.number_input(f"{k} {info['nama']} ({info['arah']})", min_value=0, max_value=100, step=5,
+                                        value=int(round(w_awal[k] * 100)), key=f"k_w_{k}_{preset}", help=info["ket"])
+        total = sum(bobot.values())
+        st.caption(f"Total bobot yang dimasukkan: {total}. Bobot dinormalkan otomatis agar berjumlah 100%." if total != 100 else "Total bobot: 100.")
+    if len(pilih) < 2:
+        st.info("Pilih minimal dua alternatif.")
+        return
+    X = kp.matriks(panel, [nama_ke_kode[p] for p in pilih], tahun)
+    masalah = kp.periksa(X, {k: float(v) for k, v in bobot.items()})
+    if masalah:
+        for m in masalah:
+            st.error(m)
+        return
+    b = {k: float(v) for k, v in bobot.items()}
+    H = kp.hitung(X, b)
+    tampil = lambda idx: [sd.nama(i) for i in idx]
+    with st.container(border=True):
+        html(ui.judul(f"Peringkat prioritas, {tahun}", "Skor 0–1; makin tinggi makin diprioritaskan menurut bobot yang dipilih"))
+        t = pd.DataFrame({"Peringkat": H["peringkat"].values, "Provinsi": tampil(H.index), "Skor": H["skor"].round(3).values})
+        a, bkol = st.columns([1, 1.3])
+        a.dataframe(t, hide_index=True, use_container_width=True)
+        bkol.bar_chart(pd.DataFrame({"Skor": H["skor"].values}, index=tampil(H.index)), horizontal=True)
+        k = kp.kontribusi(X, b).loc[H.index]
+        k.index = tampil(k.index)
+        st.caption("Kontribusi tiap kriteria terhadap skor (w × r):")
+        st.bar_chart(k)
+        besar = X[X["lonjakan_maks"] > 2]
+        if len(besar):
+            html(ui.note("Periksa kualitas data", "TPT " + ", ".join(sd.nama(p) for p in besar.index) + " pernah berubah lebih dari 2 poin dalam setahun pada periode 2021 sampai tahun analisis. "
+                         "Perubahan sebesar ini perlu dicek (mis. perubahan cakupan wilayah atau metode) sebelum dipakai untuk keputusan; "
+                         "kriteria C2 dan C4 provinsi tersebut mungkin tidak sebanding antartahun.", "warn"))
+    pendek = X[X["n_tahun"] < X["n_tahun"].max()]
+    if len(pendek):
+        html(ui.note("Deret data lebih pendek", ", ".join(sd.nama(p) for p in pendek.index) + " hanya punya data TPT beberapa tahun (provinsi baru); "
+                     "C4 dihitung dari tahun yang tersedia sehingga tidak sepenuhnya sebanding dengan provinsi lain.", "warn"))
+    with st.container(border=True):
+        html(ui.judul("Uji sensitivitas", "Apakah peringkat berubah bila bobot diubah?"))
+        T = kp.tabel_skenario(X)
+        T.index = tampil(T.index)
+        T.columns = [c.split(":")[0] for c in T.columns]
+        st.dataframe(T, use_container_width=True)
+        r = kp.ketahanan(X, b)
+        r.index = tampil(r.index)
+        st.caption("Proporsi 5.000 simulasi bobot acak (di sekitar bobot yang dipilih) tempat tiap provinsi berperingkat 1:")
+        st.dataframe((r * 100).round(1).rename("% simulasi peringkat 1").to_frame(), use_container_width=True)
+        teratas = H.index[0]
+        stabil = (T.loc[sd.nama(teratas)] == 1).all()
+        st.markdown(f"**Bacaan:** {'Peringkat 1 stabil pada semua skenario bobot.' if stabil else 'Peringkat 1 berubah pada sebagian skenario, jadi hasil bergantung pada bobot; perlakukan sebagai arahan awal.'}")
+    with st.expander("Matriks keputusan dan normalisasi (dapat ditelusuri)"):
+        M = X[kp.KODE].copy(); M.index = tampil(M.index)
+        M.columns = [f"{c} ({kp.KRITERIA[c]['arah']})" for c in M.columns]
+        st.caption("Matriks keputusan awal X (satuan: C1, C3, C4 dalam %, C2 dalam poin persentase):")
+        st.dataframe(M.round(3), use_container_width=True)
+        R = H[kp.KODE].copy(); R.index = tampil(R.index)
+        st.caption("Matriks ternormalisasi R: benefit r = x / max; cost r = min / x.")
+        st.dataframe(R.round(3), use_container_width=True)
+        st.download_button("Unduh hasil (CSV)", H.assign(provinsi=tampil(H.index)).to_csv(index=False).encode("utf-8"), f"hasil_wsm_{tahun}.csv", "text/csv")
+    html(ui.note("Keterbatasan", "Hanya empat kriteria dari data yang tersedia; biaya program, kapasitas pelatihan, dan jumlah angkatan kerja belum masuk model. "
+                 "Bobot bersifat subjektif. Skor menunjukkan asosiasi indikator, bukan efek program. Keputusan akhir tetap pada pengambil keputusan.", "info"))
 
 # ---------------------------------------------------------------- Kerangka
 if not st.session_state.get("user"):
@@ -544,6 +691,7 @@ html(ui.header("Dashboard SIE-KERJA", "Prototipe proyek mahasiswa · Kelompok 4 
                f"Data hingga {LABEL[PERIODE[-1]]}"))
 bar_akun()
 nav = st.radio("Halaman", HALAMAN, horizontal=True, key="nav", label_visibility="collapsed")
-{HALAMAN[0]: tab_ringkasan, HALAMAN[1]: tab_provinsi, HALAMAN[2]: tab_pasar, HALAMAN[3]: tab_intelijen,
- HALAMAN[4]: tab_bandingkan, HALAMAN[5]: tab_tentang}[nav]()
+{"Ringkasan Nasional": tab_ringkasan, "Tren & Provinsi": tab_provinsi, "Pasar & Kompetitor": tab_pasar,
+ "Hasil Intelijen & Rekomendasi": tab_intelijen, "Dukungan Keputusan": tab_keputusan,
+ "Bandingkan Provinsi": tab_bandingkan, "Unggah & Periksa Data": tab_unggah, "Tentang & Metodologi": tab_tentang}[nav]()
 st.caption("Kelompok 4 · F7A5 · Intelijen Ekonomi · Data: BPS, Kemnaker, Karirhub (statis, bukan data langsung)")
