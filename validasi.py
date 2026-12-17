@@ -122,6 +122,8 @@ def periksa_unggahan(d, provinsi_dikenal=None):
     if galat:
         return None, galat, peringatan
     d["tpt_persen"] = num
+    if num.notna().any() and num.max() <= 1:
+        peringatan.append("semua nilai 'tpt_persen' ≤ 1; kemungkinan satuan pecahan (0,059 berarti 5,9%) — periksa, nilai harus dalam persen")
     kosong = int(d["provinsi"].isna().sum() + d["tpt_persen"].isna().sum())
     d = d.dropna(subset=["provinsi", "tpt_persen"])
     if kosong:

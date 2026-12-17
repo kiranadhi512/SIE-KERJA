@@ -1,0 +1,278 @@
+[
+ {
+  "id": "D-01",
+  "nama": "dataset valid",
+  "lulus": true,
+  "aktual": "38 baris, galat=[]"
+ },
+ {
+  "id": "D-02",
+  "nama": "kolom wajib hilang",
+  "lulus": true,
+  "aktual": "kolom wajib hilang: tpt_persen. Kolom yang ditemukan: provin"
+ },
+ {
+  "id": "D-03",
+  "nama": "nilai bukan angka",
+  "lulus": true,
+  "aktual": "[\"kolom 'tpt_persen' berisi 1 nilai bukan angka\", \"kolom 'tpt_persen' punya 1 nilai di luar rentang 0–100\"]"
+ },
+ {
+  "id": "D-04",
+  "nama": "nilai kosong dan duplikat",
+  "lulus": true,
+  "aktual": "3 baris, peringatan=['2 nilai kosong pada kolom wajib; barisnya diabaikan', '1 baris duplikat menurut provinsi; analisis memakai rata-rata per provinsi']"
+ },
+ {
+  "id": "D-05",
+  "nama": "satuan/format salah: koma desimal",
+  "lulus": true,
+  "aktual": "[\"kolom 'tpt_persen' berisi 2 nilai bukan angka\"]"
+ },
+ {
+  "id": "D-06",
+  "nama": "satuan/format salah: tanda %",
+  "lulus": true,
+  "aktual": "[\"kolom 'tpt_persen' berisi 2 nilai bukan angka\"]"
+ },
+ {
+  "id": "D-07",
+  "nama": "satuan salah: pecahan 0,059 (harus ditolak/diperingatkan)",
+  "lulus": true,
+  "aktual": "galat=[], peringatan=[\"semua nilai 'tpt_persen' ≤ 1; kemungkinan satuan pecahan (0,059 berarti 5,9%) — periksa, nilai harus dalam persen\"], lolos=True"
+ },
+ {
+  "id": "D-08",
+  "nama": "nilai negatif",
+  "lulus": true,
+  "aktual": "[\"kolom 'tpt_persen' punya 1 nilai di luar rentang 0–100\"]"
+ },
+ {
+  "id": "D-09",
+  "nama": "berkas tanpa baris",
+  "lulus": true,
+  "aktual": "['berkas tidak berisi baris data']"
+ },
+ {
+  "id": "D-10",
+  "nama": "provinsi tidak dikenal",
+  "lulus": true,
+  "aktual": "['1 nama provinsi tidak dikenal: Wakanda']"
+ },
+ {
+  "id": "D-11",
+  "nama": "nama kolom beda huruf/spasi dinormalkan",
+  "lulus": true,
+  "aktual": "galat=[]"
+ },
+ {
+  "id": "D-12",
+  "nama": "pemeriksaan semua berkas saat start",
+  "lulus": true,
+  "aktual": "12 berkas; Galat: ump_provinsi_clean.csv(dipakai=False)"
+ },
+ {
+  "id": "D-13",
+  "nama": "galat pada berkas yang tidak dipakai tidak menghentikan aplikasi",
+  "lulus": true,
+  "aktual": "galat_saja=0"
+ },
+ {
+  "id": "C-01",
+  "nama": "tpt_rata2 = rata-rata Feb dan Agu (Aceh 2022)",
+  "lulus": true,
+  "aktual": "6.0700 vs 6.0700"
+ },
+ {
+  "id": "C-02",
+  "nama": "tpt_rata2 benar di semua 178 baris",
+  "lulus": true,
+  "aktual": "selisih maks 1.78e-15"
+ },
+ {
+  "id": "C-03",
+  "nama": "perubahan persentase UMP DKI 2024",
+  "lulus": true,
+  "aktual": "manual 3.3780 vs aplikasi 3.3780"
+ },
+ {
+  "id": "C-04",
+  "nama": "UMP yoy Papua Pegunungan 2025 bukan 0 palsu (regresi)",
+  "lulus": true,
+  "aktual": "nan"
+ },
+ {
+  "id": "C-05",
+  "nama": "dimensi dataset terintegrasi",
+  "lulus": true,
+  "aktual": "(178, 9), provinsi=38, tahun 2021-2025"
+ },
+ {
+  "id": "C-06",
+  "nama": "integrasi ulang identik dengan berkas tersimpan",
+  "lulus": true,
+  "aktual": "(178, 9)"
+ },
+ {
+  "id": "C-07",
+  "nama": "5 sampel manual cocok dengan tabel sumber",
+  "lulus": true,
+  "aktual": "5/5 cocok"
+ },
+ {
+  "id": "W-01",
+  "nama": "skor WSM = hitung manual/spreadsheet (4 desimal)",
+  "lulus": true,
+  "aktual": "selisih maks 0.000034; papua=0.8972, papua barat daya=0.8655, jawa barat=0.7399, banten=0.7315, kepulauan riau=0.7003"
+ },
+ {
+  "id": "W-02",
+  "nama": "kode independen (numpy) sama dengan keputusan.hitung",
+  "lulus": true,
+  "aktual": "selisih maks 1.1e-16"
+ },
+ {
+  "id": "W-03",
+  "nama": "peringkat dasar: Papua 1, Papua Barat Daya 2",
+  "lulus": true,
+  "aktual": "['papua', 'papua barat daya', 'jawa barat', 'banten', 'kepulauan riau']"
+ },
+ {
+  "id": "W-04",
+  "nama": "skenario 4: Papua Barat Daya peringkat 1, Papua peringkat 5",
+  "lulus": true,
+  "aktual": "{'banten': 3, 'jawa barat': 2, 'kepulauan riau': 4, 'papua': 5, 'papua barat daya': 1}"
+ },
+ {
+  "id": "W-05",
+  "nama": "Monte Carlo: Papua 75,3% peringkat 1, jumlah = 100%",
+  "lulus": true,
+  "aktual": "{'papua': 0.753, 'jawa barat': 0.01, 'papua barat daya': 0.238, 'kepulauan riau': 0.0, 'banten': 0.0}"
+ },
+ {
+  "id": "W-06",
+  "nama": "bobot tidak berjumlah 1 dinormalkan",
+  "lulus": true,
+  "aktual": "50-50-50-50 == 25-25-25-25"
+ },
+ {
+  "id": "W-07",
+  "nama": "hanya 1 alternatif ditolak",
+  "lulus": true,
+  "aktual": "['Pilih minimal dua alternatif.']"
+ },
+ {
+  "id": "W-08",
+  "nama": "semua bobot 0 ditolak",
+  "lulus": true,
+  "aktual": "['Bobot harus tidak negatif dan jumlahnya lebih dari nol.']"
+ },
+ {
+  "id": "W-09",
+  "nama": "PDRB negatif (Papua Tengah 2025) ditolak untuk kriteria cost",
+  "lulus": true,
+  "aktual": "C3=-21.8; ['C3 bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif.']"
+ },
+ {
+  "id": "W-10",
+  "nama": "provinsi tanpa data tahun terpilih tidak menyebabkan crash",
+  "lulus": true,
+  "aktual": "['papua selatan: ada kriteria tanpa data, alternatif tidak dapat dinilai.']"
+ },
+ {
+  "id": "W-11",
+  "nama": "dua alternatif dengan C2 semua 0 tetap terhitung",
+  "lulus": true,
+  "aktual": "periksa=[]; skor={'aceh': 0.8, 'bali': 0.341}"
+ },
+ {
+  "id": "W-12",
+  "nama": "skor sama -> peringkat sama (ties)",
+  "lulus": true,
+  "aktual": "{'A': 1, 'B': 1}"
+ },
+ {
+  "id": "W-13",
+  "nama": "shortlist default 2025 = 5 TPT tertinggi",
+  "lulus": true,
+  "aktual": "['papua', 'jawa barat', 'papua barat daya', 'kepulauan riau', 'banten']"
+ },
+ {
+  "id": "A-01",
+  "nama": "daftar valid",
+  "lulus": true,
+  "aktual": "Akun dibuat. Silakan masuk."
+ },
+ {
+  "id": "A-02",
+  "nama": "email tidak valid",
+  "lulus": true,
+  "aktual": "Format email tidak valid."
+ },
+ {
+  "id": "A-03",
+  "nama": "sandi < 8 karakter",
+  "lulus": true,
+  "aktual": "Sandi minimal 8 karakter."
+ },
+ {
+  "id": "A-04",
+  "nama": "konfirmasi sandi beda",
+  "lulus": true,
+  "aktual": "Konfirmasi sandi tidak sama."
+ },
+ {
+  "id": "A-05",
+  "nama": "email sudah terdaftar",
+  "lulus": true,
+  "aktual": "Email sudah terdaftar."
+ },
+ {
+  "id": "A-06",
+  "nama": "masuk dengan sandi salah ditolak",
+  "lulus": true,
+  "aktual": "None"
+ },
+ {
+  "id": "A-07",
+  "nama": "masuk dengan sandi benar",
+  "lulus": true,
+  "aktual": "pengguna dikenali"
+ },
+ {
+  "id": "A-08",
+  "nama": "sandi tidak tersimpan sebagai teks biasa",
+  "lulus": true,
+  "aktual": "tabel pengguna tidak memuat teks sandi"
+ },
+ {
+  "id": "S-01",
+  "nama": "KPI nasional dihitung dari data (TPT awal 6,26; terakhir 4,68)",
+  "lulus": true,
+  "aktual": "6.26 -> 4.68 (2026-02-01 00:00:00)"
+ },
+ {
+  "id": "S-02",
+  "nama": "rekomendasi 'Jalur resmi pemerintah' hanya Karirhub",
+  "lulus": true,
+  "aktual": "['Karirhub (Kemnaker)']"
+ },
+ {
+  "id": "S-03",
+  "nama": "'Semua profil' menampilkan semua platform",
+  "lulus": true,
+  "aktual": "6"
+ },
+ {
+  "id": "S-04",
+  "nama": "laporan PDF dapat dibuat",
+  "lulus": true,
+  "aktual": "3348 byte"
+ },
+ {
+  "id": "S-05",
+  "nama": "peringkat provinsi periode terakhir menghasilkan 10 baris",
+  "lulus": true,
+  "aktual": "2026-02-01 00:00:00"
+ }
+]

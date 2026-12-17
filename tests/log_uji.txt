@@ -1,0 +1,48 @@
+[PASS] D-01 dataset valid -> 38 baris, galat=[]
+[PASS] D-02 kolom wajib hilang -> kolom wajib hilang: tpt_persen. Kolom yang ditemukan: provin
+[PASS] D-03 nilai bukan angka -> ["kolom 'tpt_persen' berisi 1 nilai bukan angka", "kolom 'tpt_persen' punya 1 nilai di luar rentang 0–100"]
+[PASS] D-04 nilai kosong dan duplikat -> 3 baris, peringatan=['2 nilai kosong pada kolom wajib; barisnya diabaikan', '1 baris duplikat menurut provinsi; analisis memakai rata-rata per provinsi']
+[PASS] D-05 satuan/format salah: koma desimal -> ["kolom 'tpt_persen' berisi 2 nilai bukan angka"]
+[PASS] D-06 satuan/format salah: tanda % -> ["kolom 'tpt_persen' berisi 2 nilai bukan angka"]
+[PASS] D-07 satuan salah: pecahan 0,059 (harus ditolak/diperingatkan) -> galat=[], peringatan=["semua nilai 'tpt_persen' ≤ 1; kemungkinan satuan pecahan (0,059 berarti 5,9%) — periksa, nilai harus dalam persen"], lolos=True
+[PASS] D-08 nilai negatif -> ["kolom 'tpt_persen' punya 1 nilai di luar rentang 0–100"]
+[PASS] D-09 berkas tanpa baris -> ['berkas tidak berisi baris data']
+[PASS] D-10 provinsi tidak dikenal -> ['1 nama provinsi tidak dikenal: Wakanda']
+[PASS] D-11 nama kolom beda huruf/spasi dinormalkan -> galat=[]
+[PASS] D-12 pemeriksaan semua berkas saat start -> 12 berkas; Galat: ump_provinsi_clean.csv(dipakai=False)
+[PASS] D-13 galat pada berkas yang tidak dipakai tidak menghentikan aplikasi -> galat_saja=0
+[PASS] C-01 tpt_rata2 = rata-rata Feb dan Agu (Aceh 2022) -> 6.0700 vs 6.0700
+[PASS] C-02 tpt_rata2 benar di semua 178 baris -> selisih maks 1.78e-15
+[PASS] C-03 perubahan persentase UMP DKI 2024 -> manual 3.3780 vs aplikasi 3.3780
+[PASS] C-04 UMP yoy Papua Pegunungan 2025 bukan 0 palsu (regresi) -> nan
+[PASS] C-05 dimensi dataset terintegrasi -> (178, 9), provinsi=38, tahun 2021-2025
+[PASS] C-06 integrasi ulang identik dengan berkas tersimpan -> (178, 9)
+[PASS] C-07 5 sampel manual cocok dengan tabel sumber -> 5/5 cocok
+[PASS] W-01 skor WSM = hitung manual/spreadsheet (4 desimal) -> selisih maks 0.000034; papua=0.8972, papua barat daya=0.8655, jawa barat=0.7399, banten=0.7315, kepulauan riau=0.7003
+[PASS] W-02 kode independen (numpy) sama dengan keputusan.hitung -> selisih maks 1.1e-16
+[PASS] W-03 peringkat dasar: Papua 1, Papua Barat Daya 2 -> ['papua', 'papua barat daya', 'jawa barat', 'banten', 'kepulauan riau']
+[PASS] W-04 skenario 4: Papua Barat Daya peringkat 1, Papua peringkat 5 -> {'banten': 3, 'jawa barat': 2, 'kepulauan riau': 4, 'papua': 5, 'papua barat daya': 1}
+[PASS] W-05 Monte Carlo: Papua 75,3% peringkat 1, jumlah = 100% -> {'papua': 0.753, 'jawa barat': 0.01, 'papua barat daya': 0.238, 'kepulauan riau': 0.0, 'banten': 0.0}
+[PASS] W-06 bobot tidak berjumlah 1 dinormalkan -> 50-50-50-50 == 25-25-25-25
+[PASS] W-07 hanya 1 alternatif ditolak -> ['Pilih minimal dua alternatif.']
+[PASS] W-08 semua bobot 0 ditolak -> ['Bobot harus tidak negatif dan jumlahnya lebih dari nol.']
+[PASS] W-09 PDRB negatif (Papua Tengah 2025) ditolak untuk kriteria cost -> C3=-21.8; ['C3 bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif.']
+[PASS] W-10 provinsi tanpa data tahun terpilih tidak menyebabkan crash -> ['papua selatan: ada kriteria tanpa data, alternatif tidak dapat dinilai.']
+[PASS] W-11 dua alternatif dengan C2 semua 0 tetap terhitung -> periksa=[]; skor={'aceh': 0.8, 'bali': 0.341}
+[PASS] W-12 skor sama -> peringkat sama (ties) -> {'A': 1, 'B': 1}
+[PASS] W-13 shortlist default 2025 = 5 TPT tertinggi -> ['papua', 'jawa barat', 'papua barat daya', 'kepulauan riau', 'banten']
+[PASS] A-01 daftar valid -> Akun dibuat. Silakan masuk.
+[PASS] A-02 email tidak valid -> Format email tidak valid.
+[PASS] A-03 sandi < 8 karakter -> Sandi minimal 8 karakter.
+[PASS] A-04 konfirmasi sandi beda -> Konfirmasi sandi tidak sama.
+[PASS] A-05 email sudah terdaftar -> Email sudah terdaftar.
+[PASS] A-06 masuk dengan sandi salah ditolak -> None
+[PASS] A-07 masuk dengan sandi benar -> pengguna dikenali
+[PASS] A-08 sandi tidak tersimpan sebagai teks biasa -> tabel pengguna tidak memuat teks sandi
+[PASS] S-01 KPI nasional dihitung dari data (TPT awal 6,26; terakhir 4,68) -> 6.26 -> 4.68 (2026-02-01 00:00:00)
+[PASS] S-02 rekomendasi 'Jalur resmi pemerintah' hanya Karirhub -> ['Karirhub (Kemnaker)']
+[PASS] S-03 'Semua profil' menampilkan semua platform -> 6
+[PASS] S-04 laporan PDF dapat dibuat -> 3348 byte
+[PASS] S-05 peringkat provinsi periode terakhir menghasilkan 10 baris -> 2026-02-01 00:00:00
+
+RINGKASAN: 46/46 lulus
