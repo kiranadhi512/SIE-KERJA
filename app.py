@@ -301,7 +301,8 @@ def tab_provinsi():
                                    "ump_yoy_persen": "Δ UMP (%)", "lengkap": "Catatan data"})
         html(ui.judul(f"Tabel perbandingan provinsi, {t2}", "TPT dan Δ TPT adalah rata-rata Feb dan Agu; kosong berarti data tidak tersedia"))
         tampil = semua[semua["Provinsi"].isin(pr)] if pr else semua
-        st.dataframe(tampil.round(2), hide_index=True, use_container_width=True)
+        st.dataframe(tampil.round(2), hide_index=True, use_container_width=True,
+                     column_config={c: st.column_config.NumberColumn(format="%.2f") for c in ["TPT (%)", "Δ TPT", "PDRB (%)", "Δ UMP (%)"]})
         a1, a2 = st.columns([3, 1])
         a1.caption(f"Menampilkan {len(tampil)} dari {len(semua)} provinsi.")
         a2.download_button("Unduh CSV (38 provinsi)", semua.round(3).to_csv(index=False).encode("utf-8"), "provinsi_tahun.csv", "text/csv")
@@ -626,12 +627,12 @@ def tab_keputusan():
             bobot[k] = col.number_input(f"{k} {info['nama']} ({info['arah']})", min_value=0, max_value=100, step=5,
                                         value=int(round(w_awal[k] * 100)), key=f"k_w_{k}_{preset}", help=info["ket"])
         total = sum(bobot.values())
-        st.caption(f"Total bobot yang dimasukkan: {total}. Bobot dinormalkan otomatis agar berjumlah 100%." if total != 100 else "Total bobot: 100.")
+        st.caption("Total bobot: 0. Isi minimal satu bobot lebih dari nol." if total == 0 else (f"Total bobot yang dimasukkan: {total}. Bobot dinormalkan otomatis agar berjumlah 100%." if total != 100 else "Total bobot: 100."))
     if len(pilih) < 2:
         st.info("Pilih minimal dua alternatif.")
         return
     X = kp.matriks(panel, [nama_ke_kode[p] for p in pilih], tahun)
-    masalah = kp.periksa(X, {k: float(v) for k, v in bobot.items()})
+    masalah = kp.periksa(X, {k: float(v) for k, v in bobot.items()}, nama=sd.nama)
     if masalah:
         for m in masalah:
             st.error(m)
@@ -643,8 +644,12 @@ def tab_keputusan():
         html(ui.judul(f"Peringkat prioritas, {tahun}", "Skor 0–1; makin tinggi makin diprioritaskan menurut bobot yang dipilih"))
         t = pd.DataFrame({"Peringkat": H["peringkat"].values, "Provinsi": tampil(H.index), "Skor": H["skor"].round(3).values})
         a, bkol = st.columns([1, 1.3])
-        a.dataframe(t, hide_index=True, use_container_width=True)
-        bkol.bar_chart(pd.DataFrame({"Skor": H["skor"].values}, index=tampil(H.index)), horizontal=True)
+        a.dataframe(t, hide_index=True, use_container_width=True, column_config={"Skor": st.column_config.NumberColumn(format="%.3f"), "Peringkat": st.column_config.NumberColumn(format="%d")})
+        dskor = pd.DataFrame({"Provinsi": tampil(H.index), "Skor": H["skor"].values})
+        try:
+            bkol.bar_chart(dskor, x="Provinsi", y="Skor", horizontal=True, sort="-Skor")
+        except TypeError:  # versi Streamlit lama tanpa parameter sort
+            bkol.bar_chart(dskor.set_index("Provinsi"), horizontal=True)
         k = kp.kontribusi(X, b).loc[H.index]
         k.index = tampil(k.index)
         st.caption("Kontribusi tiap kriteria terhadap skor (w × r):")
@@ -663,11 +668,11 @@ def tab_keputusan():
         T = kp.tabel_skenario(X)
         T.index = tampil(T.index)
         T.columns = [c.split(":")[0] for c in T.columns]
-        st.dataframe(T, use_container_width=True)
+        st.dataframe(T, use_container_width=True, column_config={c: st.column_config.NumberColumn(format="%d") for c in T.columns})
         r = kp.ketahanan(X, b)
         r.index = tampil(r.index)
         st.caption("Proporsi 5.000 simulasi bobot acak (di sekitar bobot yang dipilih) tempat tiap provinsi berperingkat 1:")
-        st.dataframe((r * 100).round(1).rename("% simulasi peringkat 1").to_frame(), use_container_width=True)
+        st.dataframe((r * 100).rename("% simulasi peringkat 1").to_frame(), use_container_width=True, column_config={"% simulasi peringkat 1": st.column_config.NumberColumn(format="%.1f")})
         teratas = H.index[0]
         stabil = (T.loc[sd.nama(teratas)] == 1).all()
         st.markdown(f"**Bacaan:** {'Peringkat 1 stabil pada semua skenario bobot.' if stabil else 'Peringkat 1 berubah pada sebagian skenario, jadi hasil bergantung pada bobot; perlakukan sebagai arahan awal.'}")
@@ -675,10 +680,10 @@ def tab_keputusan():
         M = X[kp.KODE].copy(); M.index = tampil(M.index)
         M.columns = [f"{c} ({kp.KRITERIA[c]['arah']})" for c in M.columns]
         st.caption("Matriks keputusan awal X (satuan: C1, C3, C4 dalam %, C2 dalam poin persentase):")
-        st.dataframe(M.round(3), use_container_width=True)
+        st.dataframe(M, use_container_width=True, column_config={c: st.column_config.NumberColumn(format="%.3f") for c in M.columns})
         R = H[kp.KODE].copy(); R.index = tampil(R.index)
         st.caption("Matriks ternormalisasi R: benefit r = x / max; cost r = min / x.")
-        st.dataframe(R.round(3), use_container_width=True)
+        st.dataframe(R, use_container_width=True, column_config={c: st.column_config.NumberColumn(format="%.3f") for c in R.columns})
         st.download_button("Unduh hasil (CSV)", H.assign(provinsi=tampil(H.index)).to_csv(index=False).encode("utf-8"), f"hasil_wsm_{tahun}.csv", "text/csv")
     html(ui.note("Keterbatasan", "Hanya empat kriteria dari data yang tersedia; biaya program, kapasitas pelatihan, dan jumlah angkatan kerja belum masuk model. "
                  "Bobot bersifat subjektif. Skor menunjukkan asosiasi indikator, bukan efek program. Keputusan akhir tetap pada pengambil keputusan.", "info"))

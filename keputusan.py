@@ -60,17 +60,19 @@ def matriks(panel, provinsi, tahun):
     return pd.DataFrame(rows).set_index("provinsi")
 
 
-def periksa(X, bobot):
-    """Daftar masalah input; kosong berarti aman dihitung."""
+def periksa(X, bobot, nama=None):
+    """Daftar masalah input; kosong berarti aman dihitung. nama: fungsi untuk menampilkan nama provinsi."""
+    nama = nama or (lambda p: p)
     m = []
     if X.shape[0] < 2:
         m.append("Pilih minimal dua alternatif.")
     nilai = X[KODE]
     for p in nilai.index[nilai.isna().any(axis=1)]:
-        m.append(f"{p}: ada kriteria tanpa data, alternatif tidak dapat dinilai.")
+        m.append(f"{nama(p)}: ada kriteria tanpa data, alternatif tidak dapat dinilai.")
     for k in KODE:
         if KRITERIA[k]["arah"] == "cost" and (nilai[k].dropna() <= 0).any():
-            m.append(f"{k} bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif.")
+            sebab = ", ".join(nama(p) for p in nilai.index[nilai[k].notna() & (nilai[k] <= 0)])
+            m.append(f"{k} bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif pada {sebab}.")
         if k != "C2" and KRITERIA[k]["arah"] == "benefit" and nilai[k].dropna().max() <= 0:
             m.append(f"{k}: seluruh alternatif bernilai nol atau negatif; tidak dapat dinormalisasi.")
     if any(bobot[k] < 0 for k in KODE) or sum(bobot[k] for k in KODE) <= 0:
