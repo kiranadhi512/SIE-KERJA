@@ -42,7 +42,15 @@ d, g, p = V.periksa_unggahan(pd.DataFrame({" Provinsi ": ["Aceh"], "TPT_Persen":
 cek("D-11", "nama kolom beda huruf/spasi dinormalkan", d is not None and not g, f"galat={g}")
 ps = V.periksa_semua()
 bad = [h for h in ps if h["status"] == "Galat"]
-cek("D-12", "pemeriksaan semua berkas saat start", len(ps) > 0, f"{len(ps)} berkas; Galat: " + ", ".join(f"{h['berkas'] if 'berkas' in h else h.get('nama')}(dipakai={h['dipakai']})" for h in bad))
+cek("D-12", "pemeriksaan semua berkas saat start: tidak ada berkas berstatus Galat", len(ps) > 0 and not bad, f"{len(ps)} berkas; Galat: {[h['berkas'] for h in bad]}")
+u26 = pd.read_csv(ROOT / "data" / "ump_provinsi_clean.csv"); u26 = u26[u26.tahun == 2026].set_index("provinsi").ump_rp
+cek("D-14", "UMP 2026 Jawa Tengah, Sulawesi Tenggara, dan semua provinsi lain wajar (BUG-03)", u26["jawa tengah"] == 2327386 and u26["sulawesi tenggara"] == 3306496 and u26.max() < 1e7, f"Jateng {u26['jawa tengah']:.0f}; Sultra {u26['sulawesi tenggara']:.0f}; maks {u26.max():.0f}")
+import validasi as _v
+_t = ROOT / "uji_ump_tmp.csv"; _t.write_text("provinsi,tahun,ump_rp\nbanten,2026,31008814\nbali,2026,3207459\n")
+_h = _v.periksa_berkas("ump_provinsi_clean.csv", folder=None) if False else None
+_d = pd.read_csv(_t); _t.unlink()
+_lo, _hi = _v.SKEMA["ump_provinsi_clean.csv"][2]["ump_rp"]
+cek("D-15", "rentang UMP cukup ketat untuk menangkap 31.008.814 (salah desimal Banten) tetapi menerima 3.207.459", (_d.ump_rp > _hi).tolist() == [True, False], f"rentang valid {_lo:g}-{_hi:g}")
 cek("D-13", "galat pada berkas yang tidak dipakai tidak menghentikan aplikasi", V.galat_saja(ps) == [], f"galat_saja={len(V.galat_saja(ps))}")
 
 # ---- Validasi perhitungan
@@ -153,4 +161,4 @@ n = len(HASIL); lulus = sum(1 for h in HASIL if h[2])
 print(f"\nRINGKASAN: {lulus}/{n} lulus"); 
 for h in HASIL:
     if not h[2]: print("GAGAL:", h[0], h[1], h[3])
-Path(ROOT / "tests" / "hasil_uji.json").write_text(json.dumps([dict(id=a, nama=b, lulus=c, aktual=d) for a, b, c, d in HASIL], ensure_ascii=False, indent=1))
+Path(ROOT / "tests" / "hasil_uji.json").write_text(json.dumps([dict(id=a, nama=b, lulus=c, aktual=d) for a, b, c, d in HASIL], ensure_ascii=False, indent=1), encoding="utf-8")

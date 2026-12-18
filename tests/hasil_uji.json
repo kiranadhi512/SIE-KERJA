@@ -67,9 +67,21 @@
  },
  {
   "id": "D-12",
-  "nama": "pemeriksaan semua berkas saat start",
-  "lulus": true,
-  "aktual": "12 berkas; Galat: ump_provinsi_clean.csv(dipakai=False)"
+  "nama": "pemeriksaan semua berkas saat start: tidak ada berkas berstatus Galat",
+  "lulus": false,
+  "aktual": "12 berkas; Galat: ['ump_provinsi_clean.csv']"
+ },
+ {
+  "id": "D-14",
+  "nama": "UMP 2026 Jawa Tengah, Sulawesi Tenggara, dan semua provinsi lain wajar (BUG-03)",
+  "lulus": false,
+  "aktual": "Jateng 232738607; Sultra 330649618; maks 330649618"
+ },
+ {
+  "id": "D-15",
+  "nama": "rentang UMP cukup ketat untuk menangkap 31.008.814 (salah desimal Banten) tetapi menerima 3.207.459",
+  "lulus": false,
+  "aktual": "rentang valid 0-1e+08"
  },
  {
   "id": "D-13",
@@ -171,7 +183,7 @@
   "id": "W-09",
   "nama": "PDRB negatif (Papua Tengah 2025) ditolak untuk kriteria cost",
   "lulus": true,
-  "aktual": "C3=-21.8; ['C3 bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif.']"
+  "aktual": "C3=-21.8; ['C3 bersifat cost dan memerlukan nilai positif; ada nilai nol atau negatif pada papua tengah.']"
  },
  {
   "id": "W-10",
@@ -267,7 +279,7 @@
   "id": "S-04",
   "nama": "laporan PDF dapat dibuat",
   "lulus": true,
-  "aktual": "3348 byte"
+  "aktual": "3353 byte"
  },
  {
   "id": "S-05",
