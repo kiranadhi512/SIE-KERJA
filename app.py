@@ -645,15 +645,29 @@ def tab_keputusan():
         t = pd.DataFrame({"Peringkat": H["peringkat"].values, "Provinsi": tampil(H.index), "Skor": H["skor"].round(3).values})
         a, bkol = st.columns([1, 1.3])
         a.dataframe(t, hide_index=True, use_container_width=True, column_config={"Skor": st.column_config.NumberColumn(format="%.3f"), "Peringkat": st.column_config.NumberColumn(format="%d")})
-        dskor = pd.DataFrame({"Provinsi": tampil(H.index), "Skor": H["skor"].values})
-        try:
-            bkol.bar_chart(dskor, x="Provinsi", y="Skor", horizontal=True, sort="-Skor")
-        except TypeError:  # versi Streamlit lama tanpa parameter sort
-            bkol.bar_chart(dskor.set_index("Provinsi"), horizontal=True)
+        urut = tampil(H.index)  # urutan peringkat, dipakai di kedua grafik
+        dskor = pd.DataFrame({"Provinsi": urut, "Skor": H["skor"].values})
         k = kp.kontribusi(X, b).loc[H.index]
-        k.index = tampil(k.index)
-        st.caption("Kontribusi tiap kriteria terhadap skor (w × r):")
-        st.bar_chart(k)
+        k.index = urut
+        try:
+            import altair as alt
+            bkol.altair_chart(alt.Chart(dskor).mark_bar(color="#0068c9").encode(
+                x=alt.X("Skor:Q", scale=alt.Scale(domain=[0, 1]), title="Skor"),
+                y=alt.Y("Provinsi:N", sort=urut, title=None),
+                tooltip=["Provinsi", alt.Tooltip("Skor:Q", format=".3f")]).properties(height=240), use_container_width=True)
+        except Exception:
+            bkol.bar_chart(dskor.set_index("Provinsi"), horizontal=True)
+        st.caption("Kontribusi tiap kriteria terhadap skor (w × r), urut dari peringkat 1:")
+        try:
+            kl = k.reset_index().rename(columns={"index": "Provinsi"}).melt("Provinsi", var_name="Kriteria", value_name="Kontribusi")
+            st.altair_chart(alt.Chart(kl).mark_bar().encode(
+                x=alt.X("Provinsi:N", sort=urut, title=None, axis=alt.Axis(labelAngle=0)),
+                y=alt.Y("Kontribusi:Q", title="w × r"),
+                color=alt.Color("Kriteria:N", scale=alt.Scale(domain=["C1", "C2", "C3", "C4"], range=["#0068c9", "#83c9ff", "#ff2b2b", "#ffabab"])),
+                order=alt.Order("Kriteria:N"),
+                tooltip=["Provinsi", "Kriteria", alt.Tooltip("Kontribusi:Q", format=".3f")]).properties(height=300), use_container_width=True)
+        except Exception:
+            st.bar_chart(k)
         besar = X[X["lonjakan_maks"] > 2]
         if len(besar):
             html(ui.note("Periksa kualitas data", "TPT " + ", ".join(sd.nama(p) for p in besar.index) + " pernah berubah lebih dari 2 poin dalam setahun pada periode 2021 sampai tahun analisis. "
